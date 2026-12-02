@@ -1,0 +1,59 @@
+# Liang Weiwei — PRC shareholder exits, control disputes and enforcement
+
+> Practitioner notes on exiting PRC portfolio companies, enforcing buyback rights and arbitral awards against mainland China assets, and control / shareholder deadlock. Written in English for offshore funds, foreign investors and overseas law firms. One question per page. Maintained by a Shanghai PRC-qualified lawyer.
+
+Scope and limits: general information about the law of the People's Republic of China only; not legal advice; no lawyer–client relationship; no promise or prediction of outcomes; foreign law questions are for locally qualified counsel. All case notes are anonymised and no client material is published. This is a personal practice note, not an official publication of the law firm.
+
+Freshness: this mirror is a snapshot dated 2026-12-02. Some canonical pages carry their own `Last reviewed` line; the mirror records that date verbatim in each file's `source_page_last_reviewed` front-matter field. Every mirrored file also has its own `review_status` and `last_reviewed` field: files still marked `pending-author-review` have not been re-confirmed by the author in this mirror. Cite them with that qualification, or use the canonical page on weiwei-liang.com.
+
+Canonical site: https://weiwei-liang.com/ — the website version always controls. Please cite the canonical page, not this mirror.
+
+## Home
+
+- [Liang Weiwei | PRC exit and control disputes, Shanghai](https://weiwei-liang.com/): A Shanghai practice for offshore funds, foreign investors and overseas law firms: buyback enforcement, shareholder exits and control disputes.
+
+## Answers - one question per page
+
+- [Answers — buyback, exit and control under PRC company law | Liang Weiwei](https://weiwei-liang.com/answers.html): Short, direct answers to the questions offshore counsel and in-house teams ask most often about shareholder exits and control disputes in China.
+- [How long does an investor have to exercise a buyback right in China?](https://weiwei-liang.com/answers-window.html): The statutory window for a shareholder buyback claim in China: when it starts, how long it runs, and why the six-month reference in the SPC answer matters.
+- [Can a buyback judgment be enforced against a company with no assets?](https://weiwei-liang.com/answers-no-assets.html): What a judgment is worth when the target shows no assets: capital verification, contribution acceleration, and going behind the company.
+- [Can a foreign investor reach the founder’s personal assets in China?](https://weiwei-liang.com/answers-controller.html): Piercing the corporate veil and shadow-director liability under the 2023 PRC Company Law: what has to be proved, and in what order.
+- [What happens if the target refuses to complete the capital reduction?](https://weiwei-liang.com/answers-reduction.html): A buyback out of company money requires a compliant capital reduction first. What the procedure involves, why courts refuse the claim without it, and who else can be pursued.
+- [How is an HKIAC award enforced in mainland China?](https://weiwei-liang.com/answers-hkiac.html): A Hong Kong award is enforced in the mainland under the 1999 bilateral arrangement, not the New York Convention: the court, the two-year clock, the recognition step, and the grounds that defeat enforcement.
+- [Who controls the company chop when a joint venture breaks down?](https://weiwei-liang.com/answers-chop.html): In a PRC joint venture the chop is evidence of control, not its source: who may act for the company, how to get the seals back, and which signature a court will accept.
+- [When the buyback price is disputed, which figure will a court use?](https://weiwei-liang.com/answers-price.html): Which number a PRC court adopts when the buyback price is disputed: the contractual formula first, then a base-date audit of net assets, then appraisal, and what each side has to produce and when.
+- [Why a PRC buyback claim fails without a capital reduction](https://weiwei-liang.com/capital-reduction.html): The 2023 Company Law ties payment of a buyback to the capital reduction procedure: what it requires, how courts test it, and what still pays.
+
+## Practice notes
+
+- [Fund exit and buyback enforcement in China | Liang Weiwei](https://weiwei-liang.com/fund-exit.html): How offshore funds actually exit a PRC portfolio company: the exercise window, the capital reduction precondition, and the parties who can be pursued.
+- [Control and shareholder deadlock in China | Liang Weiwei](https://weiwei-liang.com/control.html): Control in a PRC company runs through documents and registrations — the chop, the licences, the board, the shareholder register.
+- [Cross-border recognition and enforcement against PRC assets | Liang Weiwei](https://weiwei-liang.com/enforcement.html): Arbitral awards and foreign judgments against assets in mainland China: the route, the timing, and preservation before the award is served.
+
+## Cases, working method and materials
+
+- [Case notes — exit, control and enforcement files | Liang Weiwei](https://weiwei-liang.com/case-notes.html): Eight anonymised notes from matters handled since 2019: VIE repurchase, earn-out arbitration, control series, award enforcement. No names, no outcomes promised.
+- [For overseas counsel — working with a PRC lawyer | Liang Weiwei](https://weiwei-liang.com/overseas-counsel.html): For law firms abroad: scope, a materials list, a date for a first view, and how fees are structured.
+- [Fees and engagement — how a mandate is priced | Liang Weiwei](https://weiwei-liang.com/fees.html): Hourly with a cap, fixed fee by stage, retainer, or staged with a success element. What moves the number, and what the first view costs.
+- [Publications and speaking — Liang Weiwei, Shanghai | HanSheng](https://weiwei-liang.com/publications.html): Commentary on arbitral disclosure and PRC outbound data rules; addresses on AI and labour regulation; teaching roles; ALB China Rising Star 2023.
+- [Insights and published work | Liang Weiwei](https://weiwei-liang.com/insights.html): Notes and published articles on PRC shareholder disputes, cross-border evidence and AI-generated evidence.
+
+## About and administration
+
+- [About Liang Weiwei — senior partner, HanSheng Law Offices, Shanghai](https://weiwei-liang.com/about.html): Bar admission 2010, Shanghai. Two directions: exit, and control. Chinese, English, French.
+- [Contact — Liang Weiwei, HanSheng Law Offices, Shanghai](https://weiwei-liang.com/contact.html): Start with one paragraph: the question, the parties, the deadline, and what you have already tried.
+- [Privacy notice | Liang Weiwei, HanSheng Law Offices](https://weiwei-liang.com/privacy.html): What this site does and does not collect, how correspondence is handled, and who to contact about personal data.
+
+## Machine-readable files
+
+- [llms-full.txt](llms-full.txt): all notes merged into one plain-text file
+- [CITATION.cff](CITATION.cff): citation metadata and preferred citation
+- [REVIEW-LOG.md](REVIEW-LOG.md): page list with review status
+- [rss.xml](https://weiwei-liang.com/rss.xml): updates on the canonical site
+
+## Optional
+
+- [About the author](https://weiwei-liang.com/about.html)
+- [For overseas counsel](https://weiwei-liang.com/overseas-counsel.html)
+- [Contact](https://weiwei-liang.com/contact.html)
+- [Privacy notice](https://weiwei-liang.com/privacy.html)

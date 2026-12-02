@@ -1,0 +1,177 @@
+{
+  "generator": "output/_build_repo.py",
+  "snapshot": "2026-12-02",
+  "canonical_host": "https://weiwei-liang.com",
+  "repository_suggested_name": "prc-shareholder-exits",
+  "page_count": 21,
+  "pages": [
+    {
+      "path": "/",
+      "file": "content/00-home.md",
+      "canonical": "https://weiwei-liang.com/",
+      "source_page_last_reviewed": "",
+      "review_status": "pending-author-review",
+      "last_reviewed": ""
+    },
+    {
+      "path": "/answers.html",
+      "file": "content/01-answers-index.md",
+      "canonical": "https://weiwei-liang.com/answers.html",
+      "source_page_last_reviewed": "",
+      "review_status": "pending-author-review",
+      "last_reviewed": ""
+    },
+    {
+      "path": "/answers-window.html",
+      "file": "content/02-buyback-exercise-window.md",
+      "canonical": "https://weiwei-liang.com/answers-window.html",
+      "source_page_last_reviewed": "22 November 2026",
+      "review_status": "pending-author-review",
+      "last_reviewed": ""
+    },
+    {
+      "path": "/answers-no-assets.html",
+      "file": "content/03-enforcement-no-assets.md",
+      "canonical": "https://weiwei-liang.com/answers-no-assets.html",
+      "source_page_last_reviewed": "22 November 2026",
+      "review_status": "pending-author-review",
+      "last_reviewed": ""
+    },
+    {
+      "path": "/answers-controller.html",
+      "file": "content/04-founder-personal-assets.md",
+      "canonical": "https://weiwei-liang.com/answers-controller.html",
+      "source_page_last_reviewed": "22 November 2026",
+      "review_status": "pending-author-review",
+      "last_reviewed": ""
+    },
+    {
+      "path": "/answers-reduction.html",
+      "file": "content/05-refusal-capital-reduction.md",
+      "canonical": "https://weiwei-liang.com/answers-reduction.html",
+      "source_page_last_reviewed": "22 November 2026",
+      "review_status": "pending-author-review",
+      "last_reviewed": ""
+    },
+    {
+      "path": "/answers-hkiac.html",
+      "file": "content/06-hkiac-award-enforcement.md",
+      "canonical": "https://weiwei-liang.com/answers-hkiac.html",
+      "source_page_last_reviewed": "24 November 2026",
+      "review_status": "pending-author-review",
+      "last_reviewed": ""
+    },
+    {
+      "path": "/answers-chop.html",
+      "file": "content/07-company-chop-control.md",
+      "canonical": "https://weiwei-liang.com/answers-chop.html",
+      "source_page_last_reviewed": "28 November 2026",
+      "review_status": "pending-author-review",
+      "last_reviewed": ""
+    },
+    {
+      "path": "/answers-price.html",
+      "file": "content/08-disputed-buyback-price.md",
+      "canonical": "https://weiwei-liang.com/answers-price.html",
+      "source_page_last_reviewed": "1 December 2026",
+      "review_status": "pending-author-review",
+      "last_reviewed": ""
+    },
+    {
+      "path": "/capital-reduction.html",
+      "file": "content/09-capital-reduction-prerequisite.md",
+      "canonical": "https://weiwei-liang.com/capital-reduction.html",
+      "source_page_last_reviewed": "22 November 2026",
+      "review_status": "pending-author-review",
+      "last_reviewed": ""
+    },
+    {
+      "path": "/fund-exit.html",
+      "file": "content/10-fund-exit-buyback.md",
+      "canonical": "https://weiwei-liang.com/fund-exit.html",
+      "source_page_last_reviewed": "",
+      "review_status": "pending-author-review",
+      "last_reviewed": ""
+    },
+    {
+      "path": "/control.html",
+      "file": "content/11-control-deadlock.md",
+      "canonical": "https://weiwei-liang.com/control.html",
+      "source_page_last_reviewed": "",
+      "review_status": "pending-author-review",
+      "last_reviewed": ""
+    },
+    {
+      "path": "/enforcement.html",
+      "file": "content/12-cross-border-enforcement.md",
+      "canonical": "https://weiwei-liang.com/enforcement.html",
+      "source_page_last_reviewed": "",
+      "review_status": "pending-author-review",
+      "last_reviewed": ""
+    },
+    {
+      "path": "/case-notes.html",
+      "file": "content/13-anonymised-case-notes.md",
+      "canonical": "https://weiwei-liang.com/case-notes.html",
+      "source_page_last_reviewed": "",
+      "review_status": "pending-author-review",
+      "last_reviewed": ""
+    },
+    {
+      "path": "/overseas-counsel.html",
+      "file": "content/14-for-overseas-counsel.md",
+      "canonical": "https://weiwei-liang.com/overseas-counsel.html",
+      "source_page_last_reviewed": "",
+      "review_status": "pending-author-review",
+      "last_reviewed": ""
+    },
+    {
+      "path": "/fees.html",
+      "file": "content/15-fees-and-engagement.md",
+      "canonical": "https://weiwei-liang.com/fees.html",
+      "source_page_last_reviewed": "",
+      "review_status": "pending-author-review",
+      "last_reviewed": ""
+    },
+    {
+      "path": "/publications.html",
+      "file": "content/16-publications-and-speaking.md",
+      "canonical": "https://weiwei-liang.com/publications.html",
+      "source_page_last_reviewed": "",
+      "review_status": "pending-author-review",
+      "last_reviewed": ""
+    },
+    {
+      "path": "/insights.html",
+      "file": "content/17-insights.md",
+      "canonical": "https://weiwei-liang.com/insights.html",
+      "source_page_last_reviewed": "",
+      "review_status": "pending-author-review",
+      "last_reviewed": ""
+    },
+    {
+      "path": "/about.html",
+      "file": "content/18-about.md",
+      "canonical": "https://weiwei-liang.com/about.html",
+      "source_page_last_reviewed": "",
+      "review_status": "pending-author-review",
+      "last_reviewed": ""
+    },
+    {
+      "path": "/contact.html",
+      "file": "content/19-contact.md",
+      "canonical": "https://weiwei-liang.com/contact.html",
+      "source_page_last_reviewed": "",
+      "review_status": "pending-author-review",
+      "last_reviewed": ""
+    },
+    {
+      "path": "/privacy.html",
+      "file": "content/20-privacy-notice.md",
+      "canonical": "https://weiwei-liang.com/privacy.html",
+      "source_page_last_reviewed": "22 November 2026",
+      "review_status": "pending-author-review",
+      "last_reviewed": ""
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+title: Liang Weiwei - PRC shareholder exits (mirror)
+description: Plain-text mirror. The authoritative version is on weiwei-liang.com.
+url: "https://weiwei-liang.com"      # canonical host, not the Pages host
+baseurl: ""
+markdown: kramdown
+theme: null
+exclude:
+  - README.md
+  - LICENSE
+  - NOTICE.md
+  - DISCLAIMER.md
+  - CITATION.cff
+  - llms.txt
+  - llms-full.txt
+  - REVIEW-LOG.md
+  - CHANGELOG.md
+  - content/
+  - profile/
+  - .github/
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+      canonical_host: "https://weiwei-liang.com"

@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "Please cite the canonical page on weiwei-liang.com, not this mirror."
+title: "PRC shareholder exits, control disputes and enforcement - practitioner notes"
+abstract: >-
+  English-language practitioner notes on exiting PRC portfolio companies,
+  enforcing buyback rights and arbitral awards against assets in mainland
+  China, and control and shareholder deadlock. One question per page. General
+  information on PRC law only; not legal advice.
+authors:
+  - family-names: Liang
+    given-names: Weiwei
+    alias: "梁维维"
+url: "https://weiwei-liang.com/"
+repository-code: "https://github.com/weiwei-85/prc-shareholder-exits"
+license: CC-BY-4.0
+keywords:
+  - PRC company law
+  - shareholder exit
+  - buyback enforcement
+  - capital reduction
+  - company chop
+  - HKIAC award enforcement
+  - shareholder deadlock
+  - China dispute resolution
+notes: >-
+  This repository is a plain-text mirror. Each note in content/ carries a
+  canonical URL, a snapshot date and a review_status. Cite a note as current
+  only when its last_reviewed field has been set by the author.
+preferred-citation:
+  type: article
+  title: "PRC shareholder exits and control disputes - practitioner notes"
+  authors:
+    - family-names: Liang
+      given-names: Weiwei
+  url: "https://weiwei-liang.com/"
+  year: 2026
+  note: "General information on PRC law; not legal advice. Cite the specific canonical page."

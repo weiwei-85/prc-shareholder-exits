@@ -1,0 +1,1842 @@
+# Liang Weiwei — PRC shareholder exits, control disputes and enforcement
+Full plain-text mirror · snapshot 2026-12-02 · canonical site https://weiwei-liang.com/
+
+GENERAL INFORMATION ONLY. NOT LEGAL ADVICE. PRC LAW ONLY. NOT A PROMISE OF ANY OUTCOME. NO LAWYER-CLIENT RELATIONSHIP IS CREATED. Every note below is marked pending author review until a last_reviewed date is set. Confirm against current law and cite the canonical page on weiwei-liang.com.
+
+==============================================================================
+
+SOURCE:      https://weiwei-liang.com/
+SNAPSHOT:    2026-12-02
+REVIEW:      pending-author-review (last_reviewed: empty)
+MIRROR FILE: content/00-home.md
+
+Shanghai · PRC-qualified · admitted 2010
+
+# Shareholder exits and control disputes in China.
+
+Exits, control and the money behind them: a Shanghai practice for offshore funds, foreign-invested companies and overseas law firms. Work starts with the documents and the dates, and the first deliverable is a written view.
+
+[Make contact](https://weiwei-liang.com/contact.html)
+
+[Case notes](https://weiwei-liang.com/case-notes.html)
+
+![Liang Weiwei, senior partner, HanSheng Law Offices, Shanghai](https://weiwei-liang.com/portrait.jpg)
+
+Liang Weiwei · Senior partner, HanSheng Law Offices, Shanghai
+
+2010
+
+Admitted
+
+PRC-qualified; sixteen years in commercial disputes, seven as senior partner.
+
+3
+
+Forums
+
+HKIAC, CIETAC, SCIA — with parallel preservation in mainland China.
+
+3
+
+Languages
+
+Chinese, English, French. Instructions taken in English.
+
+5
+
+Working days
+
+To a written first view, once the documents arrive.
+
+## Three things this practice does
+
+Practice 01
+
+### Fund exit and buyback enforcement
+
+A judgment is not a recovery. Three things decide whether money moves: the exercise window, the capital reduction, and who can be pursued.
+
+[Practice 01Fund exit and buyback enforcementA judgment is not a recovery. Three things dec](https://weiwei-liang.com/fund-exit.html)
+
+Practice 02
+
+### Control and shareholder deadlock
+
+Control is lost through documents, not through votes — the chop, the licences, the books, the board, the register.
+
+[Practice 02Control and shareholder deadlockControl is lost through documents, not through ](https://weiwei-liang.com/control.html)
+
+Practice 03
+
+### Enforcement against PRC assets
+
+Arbitral awards and foreign judgments against assets in mainland China: route, timing, preservation, and what blocks a recovery.
+
+[Practice 03Enforcement against PRC assetsArbitral awards and foreign judgments against ass](https://weiwei-liang.com/enforcement.html)
+
+## How a file usually runs
+
+- A short note from you: the question, the parties, the deadline, and what has already been tried.
+
+- Conflict check, then a materials list — not a request for the whole data room.
+
+- A written first view, with the date by which it will be delivered and a fee basis.
+
+- Either an engagement, or a clean referral to someone better placed. Both are said in writing.
+
+## Questions answered here
+
+[How long does an investor have to exercise a buyback right in China?](https://weiwei-liang.com/answers-window.html)
+
+Fund exit
+
+[Can a buyback judgment be enforced against a company with no assets?](https://weiwei-liang.com/answers-no-assets.html)
+
+Enforcement
+
+[Can a foreign investor reach the founder’s personal assets?](https://weiwei-liang.com/answers-controller.html)
+
+Liability
+
+[What happens if the target refuses to complete the capital reduction?](https://weiwei-liang.com/answers-reduction.html)
+
+Fund exit
+
+[How is an HKIAC award enforced in mainland China?](https://weiwei-liang.com/answers-hkiac.html)
+
+Enforcement
+
+[Who controls the company chop when a joint venture breaks down?](https://weiwei-liang.com/answers-chop.html)
+
+Control
+
+[When the buyback price is disputed, which figure will a court use?](https://weiwei-liang.com/answers-price.html)
+
+Fund exit
+
+## What the files look like
+
+Eight anonymised notes, drawn from matters handled since 2019: preferred-share repurchase under a VIE, an earn-out dispute in a hardware manufacturer, a control series inside a private group, an award enforced against an onshore operating entity. No client, company, court or tribunal is named, and no outcome is promised.
+
+[Read the case notes](https://weiwei-liang.com/case-notes.html)
+
+![HanSheng Lawyers Building, Century Avenue, Shanghai](https://weiwei-liang.com/firm-tower.jpg)
+
+Shanghai · Century Avenue
+
+## A firm of scale, a practice of two questions
+
+HanSheng has more than seven hundred lawyers and thirty offices; the work described here is done from its own building in Pudong, with Hong Kong counsel on a standing basis for offshore seats.
+
+## Start with the question, not the file.
+
+A paragraph describing the dispute is enough to know whether this is a matter for this practice, and to say so within two working days.
+
+[Make contact](https://weiwei-liang.com/contact.html)
+
+## Related
+
+- [One question, one page — the answers index](https://weiwei-liang.com/answers.html)
+
+- [Exiting a PRC portfolio company](https://weiwei-liang.com/fund-exit.html)
+
+- [Control and deadlock](https://weiwei-liang.com/control.html)
+
+- [Eight anonymised files](https://weiwei-liang.com/case-notes.html)
+
+==============================================================================
+
+SOURCE:      https://weiwei-liang.com/answers.html
+SNAPSHOT:    2026-12-02
+REVIEW:      pending-author-review (last_reviewed: empty)
+MIRROR FILE: content/01-answers-index.md
+
+Answers
+
+# One question, one page.
+
+Each page answers a question a client actually asked, in the order they need it: whether, how long, how much, and what to do on Monday morning.
+
+These pages are written for the person who has to make a decision, not for a citation count. Every page carries the same five things: a direct answer in the first paragraph; four facts that decide the outcome; the procedural steps; what changes if you are already in litigation; and the provisions relied on, by article number, so the Chinese text can be checked. Where a case note is used, it is a composite drawn from files of this kind and is anonymised.
+
+Nothing here is a template opinion. The answer to any real question turns on the documents: what the clause says, when the notice went out, whether capital was reduced, who signed. The pages tell you which of those to look for first.
+
+[How long does an investor have to exercise a buyback right in China?](https://weiwei-liang.com/answers-window.html)
+
+Fund exit
+
+[Can a buyback judgment be enforced against a company with no assets?](https://weiwei-liang.com/answers-no-assets.html)
+
+Enforcement
+
+[Can a foreign investor reach the founder’s personal assets?](https://weiwei-liang.com/answers-controller.html)
+
+Liability
+
+[What happens if the target refuses to complete the capital reduction?](https://weiwei-liang.com/answers-reduction.html)
+
+Fund exit
+
+[How is an HKIAC award enforced in mainland China?](https://weiwei-liang.com/answers-hkiac.html)
+
+Enforcement
+
+[Who controls the company chop when a joint venture breaks down?](https://weiwei-liang.com/answers-chop.html)
+
+Control
+
+[When the buyback price is disputed, which figure will a court use?](https://weiwei-liang.com/answers-price.html)
+
+Fund exit
+
+New pages appear on Tuesdays. If a question you need is not here, it can be asked directly — it may become the next page.
+
+## A question that is not here?
+
+Send it in one paragraph. If it has a short answer, you will get one; if it needs a file, you will be told what to send.
+
+[Ask](https://weiwei-liang.com/contact.html)
+
+## Related
+
+- [How long is the buyback window?](https://weiwei-liang.com/answers-window.html)
+
+- [Judgment against an empty company](https://weiwei-liang.com/answers-no-assets.html)
+
+- [Reaching the founder](https://weiwei-liang.com/answers-controller.html)
+
+- [How a Hong Kong award is enforced](https://weiwei-liang.com/answers-hkiac.html)
+
+- [When the target refuses the reduction](https://weiwei-liang.com/answers-reduction.html)
+
+- [Why claims fail without a capital reduction](https://weiwei-liang.com/capital-reduction.html)
+
+==============================================================================
+
+SOURCE:      https://weiwei-liang.com/answers-window.html
+SNAPSHOT:    2026-12-02
+REVIEW:      pending-author-review (last_reviewed: empty)
+MIRROR FILE: content/02-buyback-exercise-window.md
+
+Answer · Fund exit
+
+# How long does an investor have to exercise a buyback right in China?
+
+If the contract fixes no period, expect a court to require exercise within about six months of the triggering event. Where the contract does fix a period, that period is read first. Waiting years is the most common reason a valid claim fails.
+
+Can you still exercise?
+
+Yes — if the trigger can be proved from documents, and the notice went out in time. The strength of the claim does not cure a late notice.
+
+How long
+
+Contract period first. Absent a period, a reasonable period, in practice no more than about six months. The limitation period for the money runs separately, from the day after the request.
+
+How much
+
+Principal plus the agreed premium or interest, subject to the limits a court applies to agreed returns and to proof of loss. At the level of magnitude, the dispute is usually over the premium, not the principal.
+
+First step
+
+A written notice of exercise, delivered in a way you can prove. Not a call, not a meeting minute, not a reminder in a quarterly report.
+
+## Why the window, and not the merits, decides most of these files
+
+The buyback right is a right to require the company to purchase shares at a price. It is not a claim that sits and waits. Where the parties set no deadline, the court asks whether the investor acted within a reasonable time after it knew the trigger had occurred — and the answer has generally been that a period beyond about six months is too long. The reasoning is that the company, its creditors and its other shareholders cannot be kept in suspense indefinitely while the investor decides whether to use a right it already had.
+
+This is distinct from the limitation period. Once the request is validly made, the claim for the money runs on its own clock, and that clock is measured in years, not months. Files fail at the first gate far more often than at the second — an investor with an impeccable claim and a four-year-old trigger is in a weaker position than an investor with a thin claim and a notice sent last quarter.
+
+## What the notice must contain
+
+- The trigger relied on, identified by document and date.
+
+- A clear demand to purchase, not a request to discuss.
+
+- The price, or the formula and its inputs.
+
+- A delivery method that produces evidence — courier receipt, signed acknowledgement, or a channel the contract names.
+
+## Where this is written
+
+- Company Law of the PRC (2023), article 89 — the dissenters’ repurchase right and its sixty-day / ninety-day structure.
+
+- Minutes of the Ninth National Courts’ Civil and Commercial Trial Work Conference, paragraph 5 — valuation arrangements in investment agreements, and the capital reduction requirement.
+
+- Supreme People’s Court, selected questions and answers (ninth batch), question 2 — the reasonable period for exercising the right, treated as no more than about six months, with the limitation period running from the day after the request.
+
+- Civil Code of the PRC, article 188 — the three-year limitation period.
+
+The article numbers above are given so that a reader can check them against the Chinese text. Where a matter turns on a provision not listed here, the provision is identified in the advice rather than assumed.
+
+Liang Weiwei
+
+Senior Partner, HanSheng Law Offices · PRC-qualified lawyer, Shanghai · Chinese, English, French
+
+Sixteen years in practice, focused on two directions: exit and control. Domestically, buyback and shareholder exit; across borders, fund exit under offshore structures, VIE layers, and the enforcement of arbitral awards against PRC assets.
+
+[Profile](https://weiwei-liang.com/about.html)
+
+## Is the window still open?
+
+Send the trigger date, the contract clause and the notice history. A first view takes a day.
+
+[Ask about a file](https://weiwei-liang.com/contact.html)
+
+## Related
+
+- [Why claims fail without a capital reduction](https://weiwei-liang.com/capital-reduction.html)
+
+- [When the target refuses the reduction](https://weiwei-liang.com/answers-reduction.html)
+
+- [Fund exit and buyback enforcement](https://weiwei-liang.com/fund-exit.html)
+
+Last reviewed: 22 November 2026. This note states PRC law and practice as at that date and is general information only.
+
+==============================================================================
+
+SOURCE:      https://weiwei-liang.com/answers-no-assets.html
+SNAPSHOT:    2026-12-02
+REVIEW:      pending-author-review (last_reviewed: empty)
+MIRROR FILE: content/03-enforcement-no-assets.md
+
+Answer · Enforcement
+
+# Can a buyback judgment be enforced against a company with no assets?
+
+A judgment establishes the debt. It does not find the money. Three questions decide recovery: whether the capital reduction was completed, whether another party can be added at the enforcement stage, and whether the company was a one-person entity.
+
+Can you collect?
+
+Not from an empty company. From the person behind it, often yes — but on a ground that has to be pleaded and proved, not assumed.
+
+How long
+
+Enforcement application within the statutory period after the judgment takes effect; adding a party and separate liability claims run on their own schedules. Expect months, not weeks.
+
+How much
+
+Recovery is bounded by what the additional party is held liable for — in a one-person company, the shareholder may be required to prove the assets were kept separate.
+
+First step
+
+Asset tracing before the enforcement application: bank accounts, receivables, equity, and any transfer out of the company in the months after the trigger.
+
+## The three routes, in the order they are usually tried
+
+### One: the reduction was never done
+
+Where payment depends on a reduction of registered capital and the reduction was never completed or never properly noticed to creditors, the obligation remains unperformed. That is a performance problem, and it keeps the claim alive against the company and, in some configurations, against those who should have run the procedure.
+
+### Two: add the right party at the enforcement stage
+
+Enforcement is not limited to the defendant named in the judgment. Where the company was a one-person limited liability company, the sole shareholder can be added, and the burden falls on that shareholder to show the assets were kept separate. That reversal of the burden is the single most useful procedural fact in these files.
+
+### Three: a separate claim against the controller
+
+Independently of enforcement, a claim lies where a shareholder abused the separate legal personality to avoid obligations, and — under the 2023 Company Law — where a controller who actually directed the company’s conduct caused loss to creditors. These are evidence-heavy claims: money flows, staff, premises, related-party transactions, and the absence of any real decision-making at the company.
+
+## What tends to be missed
+
+Transfers made after the trigger date, before any judgment, are the ones that matter most and are the ones least often documented. A payment to a related party, a release of a receivable, a sale of the only operating asset at book value — each is a fact that a later claim depends on, and each disappears from the record if nobody looked in the first months.
+
+## Where this is written
+
+- Company Law of the PRC (2023), articles 23 and 192 — disregard of separate personality, the one-person company presumption, and liability of a controller who directs the company.
+
+- Minutes of the Ninth National Courts’ Civil and Commercial Trial Work Conference, paragraph 5 — the capital reduction requirement for buyback performance.
+
+- Provisions on changing and adding parties in civil enforcement (2020), article 20 — adding a sole shareholder of a one-person company.
+
+- Company Law of the PRC (2023), articles 224 to 226 — reduction of registered capital, notice to creditors, and the consequences of a defective reduction.
+
+Liang Weiwei
+
+Senior Partner, HanSheng Law Offices · PRC-qualified lawyer, Shanghai · Chinese, English, French
+
+Sixteen years in practice, focused on two directions: exit and control. Domestically, buyback and shareholder exit; across borders, fund exit under offshore structures, VIE layers, and the enforcement of arbitral awards against PRC assets.
+
+[Profile](https://weiwei-liang.com/about.html)
+
+## Has the company already been emptied?
+
+The useful work is done in the first months after the trigger, while the transfers are still visible.
+
+[Ask about a file](https://weiwei-liang.com/contact.html)
+
+## Related
+
+- [Reaching the founder's personal assets](https://weiwei-liang.com/answers-controller.html)
+
+- [Enforcement against PRC assets](https://weiwei-liang.com/enforcement.html)
+
+- [Why claims fail without a capital reduction](https://weiwei-liang.com/capital-reduction.html)
+
+Last reviewed: 22 November 2026. This note states PRC law and practice as at that date and is general information only.
+
+==============================================================================
+
+SOURCE:      https://weiwei-liang.com/answers-controller.html
+SNAPSHOT:    2026-12-02
+REVIEW:      pending-author-review (last_reviewed: empty)
+MIRROR FILE: content/04-founder-personal-assets.md
+
+Answer · Liability
+
+# Can a foreign investor reach the founder’s personal assets?
+
+Yes, but not by suing the founder for the company’s debt. There are three doors, and each one has a threshold that is evidentiary rather than legal: separate personality abused, a one-person company unable to show separation, or a controller who directed the company to harm creditors.
+
+Can you reach him?
+
+On one of three grounds, pleaded separately and proved with documents. Joining him as a co-defendant without a ground does not work.
+
+How long
+
+A separate claim adds a year or more over pure enforcement. Deciding early whether to run both in parallel is the main scheduling choice.
+
+How much
+
+Liable to the extent of the loss caused or the obligations avoided — not automatically for the whole judgment sum.
+
+First step
+
+Evidence of sameness: shared staff, shared premises, funds moved without consideration, decisions taken outside the company.
+
+## Door one: the one-person company
+
+Where the company has a single shareholder, the law presumes the assets were not kept separate, and it is the shareholder who must prove otherwise. In practice this means the founder has to produce books, accounts and flows that show a real boundary. Where those do not exist, the door opens without much argument.
+
+## Door two: disregard of separate personality
+
+Where a shareholder uses the company to avoid obligations and harms creditors, liability follows the shareholder. The 2023 statute also addresses the horizontal case — companies under common control used against creditors of one another. The threshold is conduct plus harm, and the evidence is almost always financial rather than documentary formality.
+
+## Door three: the controller who directed the company
+
+The 2023 Company Law introduced liability for an actual controller who instructs the company to act in a way that harms the company or its creditors, and provides for joint liability where the instruction causes loss. For a fund, this is the most useful addition in decades: it addresses the person who ran the business while holding no shares and signing nothing.
+
+## What the file needsCorporate and banking records showing where money went and on whose instruction.Evidence of operational sameness: staff, premises, equipment, email domains, decision-making.Related-party transactions at other than arm’s length, particularly after the trigger date.A schedule linking each transfer to a loss suffered by the fund.Where this is writtenCompany Law of the PRC (2023), article 23 — disregard of separate personality, the horizontal case, and the one-person company presumption.Company Law of the PRC (2023), article 192 — liability of a controller who directs the company.Provisions on changing and adding parties in civil enforcement (2020), article 20 — the sole shareholder at the enforcement stage.Civil Code of the PRC, article 83 — abuse of the separate personality by an investor.Liang WeiweiSenior Partner, HanSheng Law Offices · PRC-qualified lawyer, Shanghai · Chinese, English, FrenchSixteen years in practice, focused on two directions: exit and control. Domestically, buyback and shareholder exit; across borders, fund exit under offshore structures, VIE layers, and the enforcement of arbitral awards against PRC assets.[Profile](https://weiwei-liang.com/about.html)Is he still holding the assets?Whether the founder can be reached is decided by what the records show, and by how early they were gathered.[Ask about a file](https://weiwei-liang.com/contact.html)
+
+## Related
+
+- [Who holds the company chop in a deadlock](https://weiwei-liang.com/answers-chop.html)
+
+- [Judgment against an empty company](https://weiwei-liang.com/answers-no-assets.html)
+
+- [Control and shareholder deadlock](https://weiwei-liang.com/control.html)
+
+- [Enforcement against PRC assets](https://weiwei-liang.com/enforcement.html)
+
+Last reviewed: 22 November 2026. This note states PRC law and practice as at that date and is general information only.
+
+==============================================================================
+
+SOURCE:      https://weiwei-liang.com/answers-reduction.html
+SNAPSHOT:    2026-12-02
+REVIEW:      pending-author-review (last_reviewed: empty)
+MIRROR FILE: content/05-refusal-capital-reduction.md
+
+Answer · Fund exit
+
+# What happens if the target refuses to complete the capital reduction?
+
+A buyback out of company money is treated as a return of capital to a shareholder. Until the company actually reduces registered capital and protects its creditors, a Chinese court will normally refuse to order the company to pay — even where the obligation is not in doubt. The exit is to change the party you are chasing, not to argue harder about the clause.
+
+Can the company simply refuse?
+
+It cannot deny the obligation. It can refuse to run the reduction procedure, and that is enough to stop payment out of company funds for as long as it lasts.
+
+What the court does
+
+In most reported cases the claim against the company is refused for want of the precondition. That is not a finding that the money is not owed; it is a finding that this route cannot be used yet.
+
+Your actual lever
+
+The controllers, the guarantors and any signatory with assets. Liability that does not depend on a reduction is the fastest way to a collectable judgment.
+
+How long
+
+A compliant reduction takes months, not weeks: audited accounts, a shareholders’ resolution, notice to known creditors, a thirty-day public announcement, and security for creditors who object.
+
+## The defence is usually a real one, not a pretext
+
+The reason is structural. Paying a shareholder the value of its shares outside a sale or a liquidation reduces the assets available to creditors. PRC law therefore treats it as a capital transaction, not as a debt. The company must reduce registered capital, notify its creditors, publish the announcement, and satisfy any creditor that demands security. Only when those steps are done does the payment become lawful.
+
+Controllers know this. A controlling shareholder who wants to avoid paying will not say so; it will simply never convene the meeting, never produce audited accounts, and never publish the announcement. The investor then sues, wins the point on the clause, and receives a judgment it cannot collect — because the condition that unlocks payment sits entirely within the defendant’s control.
+
+## What the reduction actually requires
+
+- Balance sheet and inventory list prepared as at the reduction date.
+
+- Shareholders’ resolution by the required majority, with the new capital figure stated.
+
+- Notice to known creditors within ten days of the resolution.
+
+- Public announcement in a newspaper or the national enterprise credit system within thirty days.
+
+- Security or early payment for creditors who object within the statutory window.
+
+- Registration of the change with the market regulator, after which the shares are cancelled.
+
+Each step can be delayed, and a defect at any of them exposes the company and its officers to liability for an unlawful reduction. That liability is a separate claim, and it is sometimes the more useful one.
+
+## What to do before signature, and what to do after the trigger
+
+Before signature, the clause should do three things that the standard template does not: name the persons who must procure the reduction, fix a long-stop date with a liquidated consequence if it is missed, and make the guarantors liable on the money itself rather than on the procedure. A clause that only binds the company has bought the investor a right to litigate, not a right to be paid.
+
+After the trigger, the working assumption should be that the company will not reduce capital voluntarily. That means identifying, early, who signed a guarantee, who received the shares, whether any contribution is unpaid, and whether the reduction can be forced through a resolution. In a typical file the investor is a minority holder; forcing a resolution alone is not realistic, and the case is decided on the personal and affiliate defendants instead.
+
+## One file of this kind
+
+An offshore fund held a minority stake in a Chinese manufacturer and a buyback clause tied to a revenue target. The target was missed. The company acknowledged the trigger in writing but never convened the shareholders’ meeting that would have started the reduction. The fund sued and won on the clause; the claim for payment from the company was nonetheless refused, because the reduction had not been completed. What produced recovery was a second line of attack: two signatories had guaranteed performance, one of them a holding vehicle with receivables. Enforcement against those parties, rather than against the company, is what the file turned on. The lesson is not that the clause was badly drafted in the abstract, but that it was drafted against the wrong party.
+
+## Where this is written
+
+- Company Law of the PRC (2023), article 224 — the reduction procedure: balance sheet, creditor notice, announcement, security.
+
+- Company Law of the PRC (2023), article 226 — liability for an unlawful reduction of capital.
+
+- Minutes of the Ninth National Courts’ Civil and Commercial Trial Work Conference, paragraph 5 — an investment agreement that obliges the company to buy back shares is not enforceable until the reduction procedure is completed; other routes against other parties remain available.
+
+- Civil Code of the PRC, articles 577 and 584 — remedies and the measure of damages for breach.
+
+Article numbers are given so that the Chinese text can be checked directly. Where a matter turns on a provision not listed here, that provision is identified in the advice rather than assumed.
+
+Liang Weiwei
+
+Senior Partner, HanSheng Law Offices · PRC-qualified lawyer, Shanghai · Chinese, English, French
+
+Sixteen years in practice, focused on two directions: exit and control. Domestically, buyback and shareholder exit; across borders, fund exit under offshore structures, VIE layers, and the enforcement of arbitral awards against PRC assets.
+
+[Profile](https://weiwei-liang.com/about.html)
+
+## Who is actually liable?
+
+Send the clause, the trigger document and the signatures page. The useful question is not whether the company owes, but who else does.
+
+[Ask about a file](https://weiwei-liang.com/contact.html)
+
+## Related
+
+- [Why claims fail without a capital reduction](https://weiwei-liang.com/capital-reduction.html)
+
+- [How long to exercise the right](https://weiwei-liang.com/answers-window.html)
+
+- [Fund exit and buyback enforcement](https://weiwei-liang.com/fund-exit.html)
+
+Last reviewed: 22 November 2026. This note states PRC law and practice as at that date and is general information only.
+
+==============================================================================
+
+SOURCE:      https://weiwei-liang.com/answers-hkiac.html
+SNAPSHOT:    2026-12-02
+REVIEW:      pending-author-review (last_reviewed: empty)
+MIRROR FILE: content/06-hkiac-award-enforcement.md
+
+Answer · Enforcement
+
+# How is an HKIAC award enforced in mainland China?
+
+A Hong Kong award is enforced in the mainland under a bilateral arrangement between the Supreme People’s Court and the Hong Kong SAR, not under the New York Convention. You apply to the intermediate people’s court of the place where the respondent is domiciled, or where its assets are located. The court first recognises the award, then enforces it. The application must be made within two years, counted from the last day of the performance period fixed by the award.
+
+Where to file
+
+The intermediate court of the respondent’s domicile or the place where its assets are located. Assets in more than one province: choose one court, and keep the second court for the unpaid balance only.
+
+Time
+
+Two years, from the last day of the performance period stated in the award. Staged performance: a separate clock for each stage. No period stated: from the date the award takes effect.
+
+Two steps
+
+Recognition decides that the award may be enforced; enforcement is the machinery that follows. They are separate applications, and the second does not start until the first is done.
+
+What defeats it
+
+Five grounds, all proved by the respondent, plus public policy. The court does not re-hear the merits, but scope, notice and the set-aside status at the seat are live issues.
+
+## Why the arrangement, and not the Convention, is the right starting point
+
+Hong Kong is not a foreign seat for this purpose. There is no New York Convention route, and there is no need for one: the 1999 arrangement between the Supreme People’s Court and the Hong Kong SAR provides for mutual enforcement of arbitral awards, and it has been operating for over two decades. The judgments arrangement is a different instrument and does not apply to awards.
+
+The distinction matters in practice for two reasons. First, it fixes the court: the intermediate court, not the basic court, and not a court chosen by the claimant’s convenience. Second, it fixes the defences: the arrangement sets out its own list, which is narrower and more concrete than the general “contrary to public policy” argument that respondents tend to run. A respondent who argues that the Convention governs the file is usually arguing about the wrong instrument, and the time spent on it comes out of the two-year window.
+
+## What the 2020 supplementary arrangement changed
+
+Two changes matter to a claimant holding a Hong Kong award against assets on the mainland.
+
+The first is that applications may now be made in both places at the same time. Under the original arrangement, a claimant had to choose one forum, and could only turn to the other one for the shortfall after the first proved insufficient. The supplementary arrangement removed that sequencing rule, while capping total recovery at the sum awarded. In practice this means a claimant can preserve and pursue mainland assets without abandoning the Hong Kong route.
+
+The second is that an application may be made for recognition alone, without immediate enforcement. That matters because preservation — freezing an account, stopping a share transfer — is the step that decides whether recognition is worth anything. A recognition decision obtained after the assets have moved is a document, not a recovery.
+
+## The clock, and why it is the first thing to check
+
+The arrangement does not itself set a period; article 5 refers to the limitation rules of the forum where enforcement is sought. In the mainland that is article 250 of the Civil Procedure Law: two years, running from the last day of the period for performance stated in the award, and running separately for each instalment where performance is staged. Where the award states no period, the clock runs from the date the award takes effect.
+
+This is a limitation period, so the rules on interruption and suspension apply. But the practical point is simpler: the two-year figure looks generous and is not. Asset tracing, translation, notarisation and the choice of court can consume months, and a respondent with notice will use them. If the clock is close, the order of work changes — file, then argue.
+
+## What the court actually examines
+
+The applicant’s file is short: the application, the award, and the arbitration agreement, with translations where the court requires them. The court does not retry the dispute and does not review the tribunal’s reasoning on the merits.
+
+The respondent then has to prove one of the five grounds in article 7: that a party to the agreement lacked capacity, or the agreement was invalid under its governing law; that the respondent did not receive proper notice of the appointment or the proceedings, or could not present its case; that the award dealt with matters outside the scope submitted; that the composition of the tribunal or the procedure departed from the parties’ agreement or the law of the seat; or that the award is not yet binding, or has been set aside or suspended at the seat. Public policy is a further ground the court may raise, and it is applied narrowly.
+
+In practice, the grounds that succeed are documentary and specific: a notice sent to the wrong address, a claim outside the arbitration clause, an award that has been set aside in Hong Kong. General complaints about the reasoning do not travel.
+
+## Practical sequence
+
+- Locate assets before filing. Registry searches, bank leads, equity holdings and receivables; the court is chosen on the strength of what can be frozen, not on the respondent’s address alone.
+
+- Choose the court. Domicile and assets may point to different provinces; pick the one with the better preservation prospects, and remember a second court is only for the balance.
+
+- File the application with the award, the arbitration agreement and translations, together with a preservation application where urgency exists.
+
+- Obtain recognition. Then apply for enforcement: accounts frozen, assets seized, shares sold through the ordinary machinery.
+
+- Answer any article 7 challenge on documents. If the award has been set aside at the seat, deal with that first — it is a complete answer unless the set-aside is itself susceptible to challenge.
+
+- Recover, and only then consider the second forum for any shortfall. Applying in both places at once is permitted, but the total cannot exceed the sum awarded.
+
+## Where this is written
+
+- Arrangement between the Supreme People’s Court and the Hong Kong SAR on mutual enforcement of arbitral awards (1999, in force 2000): article 1 (mutual enforcement), article 2 (the court, and the one-court rule), article 3 (documents to be filed), article 5 (time limits governed by the law of the enforcing forum), article 7 (the five grounds and public policy).
+
+- Supplementary arrangement (2020): simultaneous applications in both places, recognition-only applications, and preservation.
+
+- Civil Procedure Law of the PRC (2023), article 250 — the two-year period for applying for enforcement; and the enforcement chapter generally.
+
+- Arbitration Ordinance of the Hong Kong SAR (Cap. 609) — for the seat side, including the grounds on which an award may be set aside.
+
+The article numbers above are given so that a reader can check them against the Chinese text. Where a matter turns on a provision not listed here, the provision is identified in the advice rather than assumed.
+
+Liang Weiwei
+
+Senior Partner, HanSheng Law Offices · PRC-qualified lawyer, Shanghai · Chinese, English, French
+
+Sixteen years in practice, focused on two directions: exit and control. Domestically, buyback and shareholder exit; across borders, fund exit under offshore structures, VIE layers, and the enforcement of arbitral awards against PRC assets.
+
+[Profile](https://weiwei-liang.com/about.html)
+
+## Is the clock still running?
+
+Send the award date, the performance period it fixes, and where the assets sit. A first view takes a day.
+
+[Ask about a file](https://weiwei-liang.com/contact.html)
+
+## Related
+
+- [Cross-border enforcement against PRC assets](https://weiwei-liang.com/enforcement.html)
+
+- [Judgment against an empty company](https://weiwei-liang.com/answers-no-assets.html)
+
+- [Fund exit and buyback enforcement](https://weiwei-liang.com/fund-exit.html)
+
+Last reviewed: 24 November 2026. This note states PRC law and practice as at that date and is general information only.
+
+==============================================================================
+
+SOURCE:      https://weiwei-liang.com/answers-chop.html
+SNAPSHOT:    2026-12-02
+REVIEW:      pending-author-review (last_reviewed: empty)
+MIRROR FILE: content/07-company-chop-control.md
+
+Answer · Control
+
+# Who controls the company chop when a joint venture breaks down?
+
+No. In a PRC company the chop is evidence of control, not its source. Control sits with whoever may act for the company — the legal representative, or a person properly authorised by the board or the shareholders. When a joint venture breaks down and one side holds the seals, the question a court asks is not who has the chop in a drawer, but who may represent the company. Answer that first and the seals follow; answer it wrong and a judgment in your favour still leaves you unable to sign anything.
+
+Does the chop decide control?
+
+No. A stolen chop in the hands of someone with apparent authority can still bind the company, and an instrument signed by the legal representative binds it with no chop at all.
+
+Can you get it back?
+
+Yes, by a claim for return of the company's seals, licences and account documents, usually combined with preservation of conduct. What must be established first is standing to sue in the company's name.
+
+How long
+
+Preservation in two to six weeks; a first-instance judgment typically six to twelve months. The operational damage starts in the first week.
+
+What breaks first
+
+Not the litigation. Tax filings, bank instructions, invoicing, customs, payroll, and the ability to commence proceedings at all.
+
+## What the chop is, and what it is not
+
+The seals — the company chop, the finance chop, the contract chop, the legal representative's own chop — are not required by the Company Law. They are required by everyone else: the registration authority, the tax bureau, the banks, customs, and the courts. That is why losing them stops a company without ending its legal existence. The chop is an operating licence to the outside world, not title to the company.
+
+## Who may act for the company
+
+Under the 2023 Company Law the legal representative is the director or manager who executes company affairs, and the company is bound by acts done in its name by that person. Limits placed on him by the articles or the shareholders' meeting do not bind a third party acting in good faith. So the fight has two fronts: who is the registered legal representative today, and whether the signatory had apparent authority when he signed.
+
+## Three moves, in this order
+
+- **Fix the record first.** A board or shareholder resolution removing the incumbent and appointing a successor, recorded and filed. If the side holding the seals also blocks the filing, the resolution plus electronic business licence is the way through, and the block itself becomes evidence.
+
+- **Demand, then preserve.** A written demand giving a stated deadline and naming the consequences, copied to the counterparty's counsel. Then an application for preservation of conduct: an order not to use the disputed seals and to deposit them with the court. This is the step that stops the bleeding, and it is measured in weeks, not months.
+
+- **Sue for return.** The claim is for return of company instruments, brought in the company's name. The practical crux is who signs the complaint: the newly appointed legal representative signs, and the resolution proving his appointment goes in as an exhibit. Without that, the court has a document it cannot attribute to anyone.
+
+## Which signature a court will accept
+
+The Ninth Civil Trial Minutes settle the question that clients ask most often: the presence or absence of a seal is not decisive. What matters is whether the person who affixed it had representative or agency authority. With authority, a document under a forged seal may still bind the company; without it, a document under a genuine seal may not, unless apparent authority applies. It protects you against the other side disposing of assets with a chop it should not hold; it also means your own instruments must be signed by someone who can prove authority, not merely stamped.
+
+## If you are already in litigation
+
+- A company that cannot seal cannot easily sue. Courts accept a complaint signed by the legal representative, supported by the appointing resolution and a short statement of the seal dispute. Where the company is in liquidation, the liquidation group holds the seals and signs.
+
+- Where the other side sues in the company's name using the retained chop, attack standing before the merits: the resolution appointing its signatory, whether that resolution was valid, and whether it was set aside within the sixty-day window.
+
+- Preservation is usually worth more than the merits in the first month: it changes what the other side can do, while the merits change only what a judgment will later say.
+
+## Where a joint venture usually stands
+
+Most Sino-foreign joint ventures leave the seals with the majority or the operational side, and the minority notices only when it must file, invoice, or terminate. Two clauses prevent most of it: seal custody naming the holder and the approval flow, and a deadlock clause fixing where the seals go. Both turn a physical scramble into a document question.
+
+## Case note
+
+A Sino-foreign manufacturing joint venture, the foreign side at forty-nine per cent and the Chinese side at fifty-one, holding every seal together with the licence originals. The board resolved to replace the legal representative; the Chinese side refused to hand over the seals and refused to cooperate with the registration change. For eleven weeks the company could not invoice, could not file, and could not sue anyone — including the party holding its seals. The foreign side, acting through the newly appointed legal representative, applied for preservation of conduct and then sued for return of the company instruments. Within four weeks the court ordered that the disputed seals not be used and be deposited with it; judgment for return followed some eight months later. Two lessons survived the file: the resolution and its filing mattered more than the seals themselves, and every week spent arguing about who owned the chop was a week of transactions that never happened.
+
+## Where this is written
+
+- Company Law of the PRC (2023), article 10 — who may serve as legal representative and how that role ends.
+
+- Company Law of the PRC (2023), article 11 — acts of the legal representative bind the company; internal limits do not bind a good-faith third party.
+
+- Company Law of the PRC (2023), article 26 — setting aside a resolution within sixty days of its making.
+
+- Civil Code of the PRC, article 61 — the legal representative; article 172 — apparent authority; article 235 — return of property.
+
+- Ninth Civil Trial Minutes (2019), article 41 — the effect of a company seal: the person, not the seal.
+
+- Civil Procedure Law of the PRC — preservation of conduct, before and during proceedings.
+
+- Measures for the Administration of Seal Engraving — seal registration, reporting of loss, and re-engraving.
+
+Liang Weiwei
+
+Senior Partner, HanSheng Law Offices · PRC-qualified lawyer, Shanghai · Chinese, English, French
+
+Sixteen years in practice, focused on two directions: exit and control. Domestically, buyback and shareholder exit; across borders, fund exit under offshore structures, VIE layers, and the enforcement of arbitral awards against PRC assets.
+
+[Profile](https://weiwei-liang.com/about.html)
+
+## Who is signing for the company today?
+
+It decides the resolution, the filing, the preservation application, and who may instruct the bank.
+
+[Ask about a file](https://weiwei-liang.com/contact.html)
+
+## Related
+
+- [Control and shareholder deadlock](https://weiwei-liang.com/control.html)
+
+- [Reaching the founder's personal assets](https://weiwei-liang.com/answers-controller.html)
+
+- [When the target refuses the reduction](https://weiwei-liang.com/answers-reduction.html)
+
+Last reviewed: 28 November 2026. This note states PRC law and practice as at that date and is general information only.
+
+==============================================================================
+
+SOURCE:      https://weiwei-liang.com/answers-price.html
+SNAPSHOT:    2026-12-02
+REVIEW:      pending-author-review (last_reviewed: empty)
+MIRROR FILE: content/08-disputed-buyback-price.md
+
+Answer · Fund exit
+
+# When the buyback price is disputed, which figure will a court use?
+
+Start with the clause. Where the agreement fixes a formula — principal plus a stated return, a multiple of invested capital, a discount to a later round — a PRC court applies that formula, and the fight moves to whether the trigger occurred and on what date. Where the clause says only “reasonable price”, the court is choosing a valuation basis, and the figure that ordinarily wins is net asset value drawn from the company’s own accounts at the base date, adjusted for what the company withheld. What a court will not do is adopt the investor’s projections of what the company might have been worth.
+
+Is the contract figure decisive?
+
+As a rule, yes. A formula is enforced as written. It is displaced where the trigger is disputed, where the figure was procured by fraud or mistake, or where payment out of the company would breach the capital rules.
+
+If there is no formula?
+
+Net asset value at the base date, from audited or court-ordered accounts. Earnings multiples appear where the parties agreed a basis for them, not as a default.
+
+Who produces the numbers?
+
+The company and the founder hold the books. The investor’s work is to make them produce, in writing, before trial — a party that withholds its own records risks the other side’s figure being accepted.
+
+How long
+
+Eighteen to twenty-four months where a base-date audit and an appraisal are ordered. A clause fixing both a formula and a base date removes most of that.
+
+## The price is a separate fight from the right
+
+Article 89 of the 2023 Company Law gives a dissenting shareholder the right to be bought out at a reasonable price in three defined situations, and, in a fourth, where a controlling shareholder abuses its rights to the serious detriment of the company or other shareholders. Whether that right exists turns on the resolution, the dissent and the clock: sixty days to agree, ninety days to sue. Price is decided on different material — the clause, the base date, the accounts. Investors lose on price less often because the law is unfavourable than because the base date was left open and the books were never obtained.
+
+## The order a court works through
+
+- **The clause, on its own terms.** Base date, formula, adjusters, currency, whether interest is built in. Ambiguity is construed against the drafter — usually the fund. A clause that survives a refusal names the date, the figure and the auditor.
+
+- **The gap.** Where the contract is silent, the Civil Code fills the price in by supplementary agreement, then course of dealing, then market price at the place of performance. Private shares have no market, so this route leads quickly to valuation.
+
+- **The accounts.** A base-date audit, ordered by the court where access is refused. The court is looking for net assets — not enterprise value, and not a cash flow model built by an adviser who never saw the ledgers.
+
+- **The deductions.** Subscribed but unpaid capital, dividends already taken, sums the investor itself owes, damage it caused. Each is proved by the respondent, and each moves the number one way only.
+
+## The four figures that actually appear
+
+**The contract figure.** Enforced where the obligor is the founder, the holding company or a guarantor: an obligation to pay a sum is a debt, not a repurchase, and needs no reduction. Against the target company the same figure meets the reduction requirement below.
+
+**Audited net assets at the base date.** The usual outcome where the clause is silent. The distance between this and the fund’s own model is where most cases settle.
+
+**Appraised value.** Ordered where the balance sheet is stale or the assets are illiquid. Slow and expensive, and it rarely helps where value sits in a licence, a customer relationship or a team that has since left.
+
+**A later transaction price.** A financing round or a sale of the founder’s stake, if close in time, arm’s length and not distressed, is strong evidence of what the parties themselves thought the equity was worth.
+
+## Why a price can be fixed and still not be paid
+
+Under article 5 of the Ninth Civil Trial Minutes a claim that the target company buy the shares is dismissed unless the statutory reduction has been completed: the balance sheet and inventory, notice to creditors within ten days, publication within thirty, and the creditor objection window under article 224 of the 2023 Company Law. A judgment fixing a price does not cure that. So plead both obligors — company and founder, or company and guarantor. The founder’s obligation to pay a sum is not conditional on a reduction; the company’s is. This single point decides more exit files than the valuation method does.
+
+## Interest, and when the clock starts
+
+Where the clause dates payment, interest runs from that date; where it does not, from a written demand naming a figure and a date. That is why the demand letter states a number rather than asserting a right. Where the price is fixed only by the judgment, courts commonly run interest from judgment — asking earlier, in the alternative, costs nothing.
+
+## What to put in front of the court first
+
+- The subscription and shareholders’ agreements, and every amendment. Price clauses are often amended, and the amendment is the one nobody produces.
+
+- The register of shareholders and the contribution record — these fix standing, and the unpaid-capital deduction.
+
+- Audited accounts, and more usefully the management accounts for the quarter containing the base date.
+
+- The resolution, the notice of meeting and the record of dissent: the sixty and ninety day windows run from the resolution, not from the refusal.
+
+- Any valuation the company itself used — a financing round, an internal transfer, a bank facility, a tax filing — and the correspondence about price. A company that offered a figure and withdrew it has made an admission.
+
+## Case note
+
+A private manufacturing group and an offshore fund holding a minority stake under a shareholders’ agreement that gave a put at “the fair value determined in good faith by the parties”. After four years without a dividend the fund exercised. The founder offered the net book value of the operating subsidiary; the fund’s adviser produced a discounted cash flow at roughly four times that. The base date, not the methodology, decided the case: the clause fixed value at the date of the exercise notice, and the court ordered a base-date audit of the consolidated accounts rather than adopting either model. Two adjustments followed — unpaid subscribed capital was deducted, and a receivable written off two months after the base date was restored. The judgment landed near the midpoint. The fund’s own valuation, prepared two years earlier for an internal purpose, was used against it. The matter ran twenty-two months, and the experts cost more than the gap between the first two offers.
+
+## Where this is written
+
+- Company Law of the PRC (2023), article 89 — repurchase on dissent; sixty days to agree, ninety days to sue; the controlling-shareholder limb; disposal within six months.
+
+- Company Law of the PRC (2023), article 161 — the equivalent right for joint-stock companies.
+
+- Company Law of the PRC (2023), article 224 — reduction of capital: balance sheet and inventory, notice within ten days, publication within thirty, creditor objections at thirty and forty-five days.
+
+- Civil Code of the PRC, articles 510 and 511 — filling gaps in an agreement, including price.
+
+- Ninth Civil Trial Minutes (2019), article 5 — valuation adjustment mechanisms with the target company, and the reduction precondition to an order to pay.
+
+- Interpretation of the Civil Procedure Law, article 112 — order to produce documents held by the other party.
+
+- Provisions on Evidence in Civil Proceedings (2019), article 95 — adverse inference where a party withholds evidence it controls.
+
+Liang Weiwei
+
+Senior Partner, HanSheng Law Offices · PRC-qualified lawyer, Shanghai · Chinese, English, French
+
+Sixteen years in practice, focused on two directions: exit and control. Domestically, buyback and shareholder exit; across borders, fund exit under offshore structures, VIE layers, and the enforcement of arbitral awards against PRC assets.
+
+[Profile](https://weiwei-liang.com/about.html)
+
+## What does your clause actually fix?
+
+If it names a formula and a base date, the valuation argument is largely over before it starts. If it does not, the drafting history decides it.
+
+[Ask about a file](https://weiwei-liang.com/contact.html)
+
+## Related
+
+- [When the target refuses the reduction](https://weiwei-liang.com/answers-reduction.html)
+
+- [Enforcing against a company with no assets](https://weiwei-liang.com/answers-no-assets.html)
+
+- [Why claims fail without a capital reduction](https://weiwei-liang.com/capital-reduction.html)
+
+Last reviewed: 1 December 2026. This note states PRC law and practice as at that date and is general information only.
+
+==============================================================================
+
+SOURCE:      https://weiwei-liang.com/capital-reduction.html
+SNAPSHOT:    2026-12-02
+REVIEW:      pending-author-review (last_reviewed: empty)
+MIRROR FILE: content/09-capital-reduction-prerequisite.md
+
+Analysis · Fund exit
+
+# Why a buyback claim fails without a capital reduction
+
+A buyback clause can be perfectly drafted and still produce nothing. Where the money is to come out of the company itself, a PRC court will normally refuse to order payment until the company has actually completed a statutory capital reduction. The obligation is not in doubt; the route is closed. What follows is what the procedure requires, how a court tests whether it was done, and which parties remain reachable while the company stalls.
+
+The rule
+
+Payment out of company funds is treated as a return of capital to a shareholder. Under the 2023 Company Law, that requires a reduction of registered capital carried out with creditor protection.
+
+The source
+
+Company Law (2023), article 89 for the repurchase right; articles 224 and following for the reduction procedure; Ninth Civil Trial Minutes, paragraph 5, for the valuation and reduction conditions in investment agreements.
+
+How long
+
+Four to eight months in a cooperative company: audited accounts, resolution, notice, a thirty-day announcement, security for objecting creditors, then registration.
+
+What still works
+
+Claims that do not depend on a reduction: guarantors, controllers, contribution acceleration, and a negotiated settlement secured by assets outside the company.
+
+## Two gates, and most files stop at the first
+
+The first gate is whether the right was exercised in time. The second is whether the money can lawfully leave the company. Investors tend to spend their energy proving the trigger and the price, on the assumption that a good clause produces a judgment that can be enforced. In practice the second gate is where claims are dismissed, and it is dismissed on a point of procedure rather than on the merits.
+
+The reason is creditor protection. A buyback paid out of the company is, economically, a return of capital to one shareholder. PRC law does not permit that to happen informally: registered capital is a public statement of the company's ability to meet its obligations, and reducing it requires the company to show its creditors what is being taken away and to protect those who object. A court asked to order payment without that step is being asked to bypass a rule that exists for third parties who are not in the room.
+
+## What a compliant reduction actually requires
+
+- **A board plan and a shareholders' resolution.** The resolution must clear the two-thirds threshold for a reduction of registered capital. A resolution signed by the investor alone is not a company act.
+
+- **Balance sheet and inventory.** Prepared as at the date fixed by the company, and available for inspection by creditors.
+
+- **Notice to known creditors.** Within ten days of the resolution, in writing, to each creditor the company knows of.
+
+- **Public announcement.** Within thirty days, in a newspaper of general circulation or through the national enterprise credit information system, stating the reduction and inviting claims.
+
+- **Protection for objecting creditors.** Within forty-five days of receiving notice, a creditor may demand full repayment or require security. The company must satisfy that demand before it registers the reduction.
+
+- **Registration.** The reduced capital is registered with the market regulator; until then the reduction is not effective against third parties.
+
+None of these steps is optional, and none can be cured retroactively by a later payment. A company that skips the announcement and registers the reduction anyway leaves the reduction open to challenge, and the payment open to a claim for return.
+
+## How a court tests it
+
+The court asks for documents, not explanations. In practice the file needs: the resolution, the audited balance sheet, proof of notice to each known creditor, the announcement, the creditors' responses and the security given, and the updated registration printout. Where the reduction was completed before the claim was heard, the usual objection disappears and the dispute moves to price and to set-off. Where it was not, the claim against the company is refused for want of the precondition — a refusal that does not extinguish the debt, but that ends the attempt to collect it from the company on that basis.
+
+Two mistakes recur. The first is treating a shareholders' resolution as the end of the process; it is the beginning of a procedure that can be blocked by a single creditor. The second is assuming the investor can complete the reduction in place of the company. It cannot: the act belongs to the company and its organs, and an investor who tries to do it alone produces documents that the registry will not accept.
+
+## What to do while the company stalls
+
+The productive move is to change the party, not to argue the clause again.
+
+- **Guarantors and co-signatories.** A guarantee of the buyback obligation is independent of the reduction. It is the cleanest route to a collectable judgment, and it is often already in the transaction documents.
+
+- **Controllers and shadow directors.** Where the refusal to run the procedure is driven by a person who controls the company, liability theories under the 2023 Company Law become available, including abuse of corporate personality and, in defined cases, liability for obstruction of capital reduction.
+
+- **Contribution acceleration.** Unpaid or defective capital contributions by other shareholders can be accelerated where the company cannot meet its obligations, which produces a pool of money that has nothing to do with the reduction.
+
+- **Settlement secured outside the company.** A payment made by the controller personally, or secured over assets outside the company, avoids the gate entirely. It is usually cheaper than four to eight months of procedure with a creditor veto at the end.
+
+- **Winding up and liquidation claims.** Where the company is insolvent and the reduction is impossible in practice, the liquidation route converts the buyback claim into a claim in the insolvency, with its own ranking and its own timing.
+
+## Timing, honestly
+
+A cooperative company with no objecting creditors can complete a reduction in four to six months. A company with a bank, a landlord and a supplier who each hold security can take longer, and a company controlled by a founder who does not want the exit can take indefinitely. Because the thirty-day announcement and the forty-five day creditor window are statutory, the floor is real: no court will treat a two-week reduction as compliant.
+
+This is why the sequence matters. Filing against the company first, and discovering the precondition at the hearing, costs a year. Filing against the guarantor first, while running the reduction in parallel, usually produces money sooner and gives the investor leverage to negotiate the rest.
+
+## A checklist before filing
+
+- The trigger, identified by document and date, and the notice of exercise with proof of delivery.
+
+- The clause, the price formula and its inputs.
+
+- Whether a guarantee or a co-signature exists, and who signed it.
+
+- Whether the company has started a reduction, and at which step it stopped.
+
+- Whether any creditor has already objected, and what security was given.
+
+- Whether the registered capital is paid up, and by whom.
+
+- Whether the controller holds assets outside the company that can be attached.
+
+This note states PRC law and practice as at its review date and is general information only. Article numbers are given so that a reader can check them against the Chinese text.
+
+Liang Weiwei
+
+Senior Partner, HanSheng Law Offices · PRC-qualified lawyer, Shanghai · Chinese, English, French
+
+Sixteen years in practice, focused on two directions: exit and control. Domestically, buyback and shareholder exit; across borders, fund exit under offshore structures, VIE layers, and the enforcement of arbitral awards against PRC assets.
+
+[Profile](https://weiwei-liang.com/about.html)
+
+## Stuck at the reduction?
+
+Send the clause, the trigger date and the company's registration printout. A first view takes a day.
+
+[Ask about a file](https://weiwei-liang.com/contact.html)
+
+## Related
+
+- [When the target refuses the reduction](https://weiwei-liang.com/answers-reduction.html)
+
+- [How long to exercise the right](https://weiwei-liang.com/answers-window.html)
+
+- [Exiting a PRC portfolio company](https://weiwei-liang.com/fund-exit.html)
+
+- [Fees and engagement](https://weiwei-liang.com/fees.html)
+
+- [Ask about a file](https://weiwei-liang.com/contact.html)
+
+Last reviewed: 22 November 2026. This note states PRC law and practice as at that date and is general information only.
+
+==============================================================================
+
+SOURCE:      https://weiwei-liang.com/fund-exit.html
+SNAPSHOT:    2026-12-02
+REVIEW:      pending-author-review (last_reviewed: empty)
+MIRROR FILE: content/10-fund-exit-buyback.md
+
+Practice · Fund exit
+
+# Exiting a PRC portfolio company when the target will not pay.
+
+The clause is usually not the problem. The problem is that a buyback out of company money is a capital transaction, and the party who controls the procedure controls the timing.
+
+Three gates decide whether an offshore fund recovers anything: whether the right was exercised inside the window, whether the company completed a compliant capital reduction, and whether anyone other than the company is liable. A file that ignores the second gate wins the argument and collects nothing.
+
+## What the file actually contains
+
+In a typical mandate the fund holds a minority stake in a PRC operating company, usually through a VIE or a Hong Kong holding layer, with a repurchase right triggered by an IPO long-stop, a revenue or profit target, or a material breach. The controller has signed, in some files, a personal guarantee; in others, only the company is bound. When the trigger fires, the fund serves notice; the company acknowledges, then does nothing; eighteen months later the fund is deciding whether to sue a company whose audited accounts show no distributable assets.
+
+The work is not one lawsuit. It is a sequence: establish the date of the trigger from documents, serve a notice that can be proved, decide the forum, preserve assets before the other side knows a claim exists, and identify the defendants who are not protected by the reduction requirement.
+
+## The three gates, in order
+
+| Gate | What decides it | What it costs if missed |
+|---|---|---|
+| The window | The contract period if it fixes one; otherwise a reasonable period, in practice no more than about six months from the trigger. Proved by the notice and its delivery record. | The right itself. A strong claim exercised late is weaker than a thin claim exercised on time. |
+| The reduction | Balance sheet, resolution, notice to known creditors, thirty-day announcement, security for objecting creditors, registration of the change. | Payment from the company. The claim is refused, not dismissed on the merits. |
+| The party | Guarantees, unpaid contributions, one-person-company status, controller direction of the company to the creditor’s detriment. | The recovery. A judgment against an empty company is an expensive document. |
+
+## What this practice does on a fund exit
+
+- Reconstructs the trigger date and the notice chain from board minutes, waivers, side letters and email, and states in writing whether the window is open.
+
+- Designs the forum: HKIAC or SCIA where the clause provides for it, PRC court where it does not, and the preservation application that has to run in parallel on the mainland.
+
+- Maps the defendants: the company, the controller, the holding vehicle, the guarantors, and any affiliate that received the assets.
+
+- Prepares the reduction argument in both directions — how to compel it, and how to argue that its absence should not bar the claim against other parties.
+
+- Prices the recovery honestly: what the claim is worth, what enforcement costs, and what a settlement at 60 cents would look like.
+
+## What this practice does not do
+
+- Give opinions on BVI, Cayman or Hong Kong law. Those are taken from counsel admitted there, and the team works with a Hong Kong chambers on a standing basis.
+
+- Guarantee a recovery, or predict what a tribunal will do. A view is given on the documents; the outcome is not promised.
+
+- Act as a mailbox between an offshore client and a PRC subsidiary. If the file needs a decision, the decision is argued.
+
+## Timing, realistically
+
+- Two weeks: documents read, trigger date and notice position fixed, defendants mapped.
+
+- Two to four weeks: notice served, preservation prepared, forum confirmed, budget approved.
+
+- Six to twelve months: arbitration or first-instance trial, in a contested file.
+
+- Three to nine months after the award: recognition, enforcement, asset tracing, and — where the company has no assets — proceedings against the parties behind it.
+
+## Documents to send first
+
+The investment agreement and any side letter or amendment; the shareholders agreement; the trigger document (audited accounts, the IPO filing, the breach notice); the notice of exercise and proof of delivery; the constitutional documents of the offshore chain; the PRC company’s latest filed accounts and credit report; any guarantee or security; and the correspondence in which the company declined to pay. Seven documents, not the data room.
+
+## Where this is written
+
+- Company Law of the PRC (2023), articles 89, 224 and 226 — the buyback right, the reduction procedure, and liability for an unlawful reduction.
+
+- Minutes of the Ninth National Courts’ Civil and Commercial Trial Work Conference, paragraph 5 — the reduction precondition, and the routes that remain open against other parties.
+
+- Civil Code of the PRC, articles 577 and 584 — breach and the measure of damages.
+
+- Arbitration Law of the PRC and the Hong Kong–mainland arrangement on enforcement of arbitral awards, where the clause provides for HKIAC.
+
+Scope: this page states PRC law only. It expresses no view on the law of any other jurisdiction, and no view on any particular file.
+
+## Is the window still open?
+
+Send the clause, the trigger document and the notice. That is enough to say whether the first gate has been passed.
+
+[Ask about a file](https://weiwei-liang.com/contact.html)
+
+## Related
+
+- [How long to exercise the right](https://weiwei-liang.com/answers-window.html)
+
+- [When the target refuses the reduction](https://weiwei-liang.com/answers-reduction.html)
+
+- [Why claims fail without a capital reduction](https://weiwei-liang.com/capital-reduction.html)
+
+- [Fees and engagement](https://weiwei-liang.com/fees.html)
+
+==============================================================================
+
+SOURCE:      https://weiwei-liang.com/control.html
+SNAPSHOT:    2026-12-02
+REVIEW:      pending-author-review (last_reviewed: empty)
+MIRROR FILE: content/11-control-deadlock.md
+
+Practice · Control
+
+# Control of a Chinese company is held in documents.
+
+Not in the shareholders agreement, and not in the seat count at the board meeting. It is held in the chop, the licences, the books, the bank and the register — and each can be moved in an afternoon.
+
+When a Sino-foreign joint venture breaks down, the party that holds the company chop, the statutory books and the bank credentials can operate the company. The party that holds the contract can sue — later, slowly, and from outside. The first 30 days decide which position you are in.
+
+## The five instruments
+
+| Instrument | Why it matters | How it is recovered |
+|---|---|---|
+| Company chop and finance chop | Without the chop, contracts, tax filings and bank instructions cannot be executed in the ordinary course. | Resolution, demand, then a claim for return of the seals; a court-ordered delivery is enforceable, an injunction is faster where the risk is dissipation. |
+| Licences and approvals | Operating licences in the company’s name can be suspended or left unrenewed by whoever controls filings. | Regulator-facing filings and, where necessary, administrative reconsideration. |
+| Statutory books and records | Shareholder rights — inspection, derivative claims, dividends — depend on access to the books. | Inspection claim, with the court specifying the documents and the place. |
+| Bank authority and U-key | Who signs, and who holds the token, decides whether cash leaves. | Bank mandate change on the strength of a resolution or a judgment, plus a preservation application. |
+| Board and shareholder register | Resolutions and appointments made without notice are the usual mechanism of a coup. | Challenge the resolution, or the registration, within the statutory period. |
+
+## Deadlock has four exits, and only one is a lawsuit
+
+- Negotiated buyout: price set by a formula agreed before the dispute, not after it.
+
+- Forced buyout or put: available only if the documents create it; the reduction gate applies as it does on any exit.
+
+- Dissolution on deadlock: a petition to the court where the shareholders’ meeting cannot function for two years and the company is in serious difficulty. It is a remedy of last resort, and it usually produces a liquidation, not a payment.
+
+- Derivative and liability claims: against directors and controllers who diverted assets or contracts. Often the fastest route to leverage, because it reaches personal exposure.
+
+A fifth route — a complaint to the public security bureau alleging misappropriation — is sometimes proposed by clients. It is a real route in defined fact patterns, and a bad one as a negotiating tactic: it converts a commercial dispute into a criminal one and narrows the space for settlement.
+
+## What this practice does on a control file
+
+- Secures the instruments first: an inventory of seals, books, bank mandates, licences and registers, with who holds each and on what authority.
+
+- Freezes before it argues: preservation against bank accounts, equity and real property, filed in parallel with the substantive claim, not after it.
+
+- Challenges resolutions and registrations within the limitation period, on procedural grounds where the merits are weak.
+
+- Builds the derivative case from the books — related-party transactions, diverted contracts, salaries voted to the controlling family.
+
+- Designs the negotiation in parallel: what the client will accept, at what number, and on what timetable.
+
+## Mistakes that decide these files
+
+- Waiting for the annual audit before acting. By then the contracts have moved.
+
+- Suing for the chop without asking for preservation of the accounts. The chop is returned after the cash has gone.
+
+- Relying on a shareholders agreement that sets 50:50 voting but leaves the register and the chop with one side.
+
+- Treating a criminal complaint as leverage. It is a commitment, not a threat.
+
+## Where this is written
+
+- Company Law of the PRC (2023), articles 57 (inspection of books), 231 (dissolution on deadlock), 188–190 (director and controller liability), 26 and 27 (challenge to resolutions).
+
+- Civil Procedure Law of the PRC, articles 103–105 — preservation of property before and during proceedings.
+
+- SPC interpretations on companies, articles 8–10 — deadlock and dissolution.
+
+Scope: PRC law only. Remedies and timetables differ where the holding layer sits offshore.
+
+## Who holds the chop today?
+
+Start with an inventory: seals, books, bank, licences, register. The answer decides what has to be filed this week.
+
+[Ask about a file](https://weiwei-liang.com/contact.html)
+
+## Related
+
+- [Reaching the founder](https://weiwei-liang.com/answers-controller.html)
+
+- [Eight anonymised files](https://weiwei-liang.com/case-notes.html)
+
+- [Enforcement against PRC assets](https://weiwei-liang.com/enforcement.html)
+
+==============================================================================
+
+SOURCE:      https://weiwei-liang.com/enforcement.html
+SNAPSHOT:    2026-12-02
+REVIEW:      pending-author-review (last_reviewed: empty)
+MIRROR FILE: content/12-cross-border-enforcement.md
+
+Practice · Enforcement
+
+# Turning an award into money in mainland China.
+
+Recognition is a procedural step. Recovery is an asset question. The two are prepared at different times, and the second one has to start before the first one is served.
+
+A Hong Kong or Singapore award against a PRC party is enforceable, and the enforcement application is usually granted. What determines the recovery is whether assets were located and preserved before the respondent knew a claim existed. Files that begin at the enforcement stage recover the bank balance that was left.
+
+## Routes, and what each requires
+
+| Instrument | Route into the mainland | Practical constraint |
+|---|---|---|
+| HKIAC award | Enforcement under the Hong Kong–mainland arrangement: application to an intermediate people’s court where the respondent is domiciled or assets sit. | Service and the certified copy have to be in order; the court will not search for assets for you. |
+| CIETAC / SCIA award | Direct enforcement as a domestic award. | Fastest route where the clause permits it; the seat has to be chosen before the dispute, not after. |
+| Foreign court judgment | Recognition under the amended Civil Procedure Law and the reciprocity practice, or enforcement of a judgment that qualifies under the 2024 amendments. | Slower and less certain than an award; the creditor normally prefers arbitration if the contract allows it. |
+| Offshore judgment against an offshore holding company | Enforcement against the offshore shares, then a separate step to reach the PRC operating entity. | Two jurisdictions, two sets of counsel, one timetable. |
+
+## Preservation is the whole game
+
+Under the Civil Procedure Law a court may preserve property before or during proceedings where the applicant shows a risk that the property will be transferred. In practice the application is filed together with the substantive claim, supported by evidence of dissipation: a share transfer registered last month, contracts novated to an affiliate, a bank account emptied after the notice. Vague assertions of flight risk are refused; a filed change of shareholder is granted.
+
+Where the tribunal sits outside the mainland, the preservation application is still made to the mainland court, and the arbitration filing is used as the evidence that a claim exists. This combination — offshore forum, onshore preservation — is the one design choice that most changes the arithmetic of a fund exit.
+
+## Asset tracing, in the order that works
+
+- Registered assets: equity in subsidiaries, real property, vehicles, intellectual property. Public registries answer most of this in a week.
+
+- Bank accounts: identified through payment records in the file, not guesswork; a court order is needed to look inside.
+
+- Receivables: contracts with known counterparties, which can be attached where the debtor is a court-recognised third party.
+
+- Assets held by nominees or affiliates: requires a separate action, usually a preservation application plus evidence of the transfer.
+
+## What blocks enforcement
+
+- A defective service record. Award and application must be served in the manner the arrangement requires.
+
+- An award that decides matters outside the arbitrable scope, or that offends public policy. Challenges are rare and narrow, but they suspend enforcement.
+
+- A respondent with no registered assets. Then the case is not an enforcement case; it is a liability case against the parties behind the company.
+
+- A preservation application filed too late, after the transfer has been registered and the counterparty is a good-faith purchaser.
+
+## Documents to send first
+
+The award and the arbitration agreement; the service record; the respondent’s registration file and latest accounts; the payment history showing the accounts used; the evidence of any transfer after the dispute began; and, for a fund, the offshore chain. Six items. The tracing starts from the payment history, so send it even where it looks routine.
+
+## Where this is written
+
+- Civil Procedure Law of the PRC (2023 amendment), articles 103–105 (preservation), 304–306 (recognition and enforcement of foreign judgments and awards).
+
+- Arrangement between the mainland and the Hong Kong SAR on reciprocal recognition and enforcement of arbitral awards (2020 revision).
+
+- New York Convention, to which the PRC is a party, and the SPC’s interpretations on enforcement of foreign arbitral awards.
+
+- Company Law of the PRC (2023), articles 23 and 192 — veil piercing and controller liability, where the company itself is empty.
+
+Scope: PRC law only; the law of the seat is taken from counsel there.
+
+## Where are the assets?
+
+Send the award, the payment history and the registration file. That answers whether this is an enforcement file or a liability file.
+
+[Ask about a file](https://weiwei-liang.com/contact.html)
+
+## Related
+
+- [Judgment against an empty company](https://weiwei-liang.com/answers-no-assets.html)
+
+- [For overseas counsel](https://weiwei-liang.com/overseas-counsel.html)
+
+- [Eight anonymised files](https://weiwei-liang.com/case-notes.html)
+
+==============================================================================
+
+SOURCE:      https://weiwei-liang.com/case-notes.html
+SNAPSHOT:    2026-12-02
+REVIEW:      pending-author-review (last_reviewed: empty)
+MIRROR FILE: content/13-anonymised-case-notes.md
+
+Case notes
+
+# Eight files, described without names.
+
+Composite notes drawn from matters handled since 2019. No client, company, court or tribunal is identified; figures are given as magnitudes; outcomes are described as procedural positions, not as results achieved.
+
+All matters are anonymised under client confidentiality. Nothing here is a prediction of any other matter, and no result is promised.
+
+Fund exit
+
+## 01 · Preferred-share repurchase under a VIE structure
+
+An offshore fund held preferred shares in a BVI vehicle that held a VIE interest in an internet platform. The repurchase right was triggered by a missed listing deadline. The company had acknowledged the trigger in correspondence but had never convened the shareholders’ meeting that starts a capital reduction.
+
+**What was done.** The trigger date was fixed from the filing record and the board waiver; notice was re-served with a delivery record; arbitration was commenced in Hong Kong; and a preservation application was filed in the mainland against the operating entity’s accounts and equity. Two individuals had given personal guarantees at the time of investment.
+
+**Where it turned.** Not on the clause, which was clear, but on the guarantees. The company’s defence — that no reduction had been completed — was a good answer to the claim against the company and no answer at all to the claim against the guarantors. The file settled after the preservation bit.
+
+Fund exit
+
+## 02 · Consumer e-commerce platform, listing condition missed
+
+An offshore fund held a minority position in a VIE-structured e-commerce group with a repurchase right triggered if an IPO did not close by a fixed date. The amount in dispute was in the tens of millions of US dollars. Three onshore entities shared the operating business, the trademarks and the payment accounts.
+
+**What was done.** The claim was framed against all three, with the evidence chain built from the group’s own filings and the trademark register. Preservation was sought simultaneously in three courts rather than sequentially, and the arbitration documents were drafted so that the onshore applications could be supported by the same evidence set.
+
+**Where it turned.** On the payment accounts. Once the accounts were frozen, the operating business could not be financed through them, and the negotiation moved from whether to pay to how much and when.
+
+Fund exit
+
+## 03 · Cayman holding structure, liability across layers
+
+A fund invested through a Cayman holding company that sat above a Hong Kong subsidiary and a mainland operating company. The claim was in the high tens of millions of US dollars, and the respondent’s case was that the entity which signed the repurchase obligation held no assets.
+
+**What was done.** The ownership chain was reconstructed from the constitutional documents and the annual filings; the flow of funds from the mainland operating company to the holding layer was traced through intercompany agreements and service fees; and a preservation application was prepared against the mainland entity’s equity in its own subsidiaries.
+
+**Where it turned.** On the intercompany flow, which supported a claim that the operating company had been used to strip value out of the group rather than simply to trade.
+
+Fund exit
+
+## 04 · Earn-out dispute in a hardware manufacturer
+
+An institution held a stake in a smart-hardware manufacturer with a repurchase right tied to performance targets. The claim was in the hundreds of millions of RMB. The dispute was not whether the target was missed — the audited accounts showed that it was — but whether adjustments in the accounts were legitimate.
+
+**What was done.** A forensic reading of three years of management accounts against the audited statements; a schedule of every adjustment above a materiality threshold; and arbitration papers that put each adjustment to the respondent as a separate question of fact. Multi-party preservation followed.
+
+**Where it turned.** On two adjustments that could not be explained by any accounting policy, which converted a valuation argument into a credibility argument.
+
+Control
+
+## 05 · Control series inside a private group
+
+A listed company’s subsidiary was in a joint operation with a private group. The group’s founding family controlled the operating entity’s seals, its books and its bank authority, and had moved two contracts to an affiliate. Claims in the series were in the hundreds of millions of RMB.
+
+**What was done.** An inventory of seals, books and bank mandates was made in the first week; a resolution challenge and a return-of-seals claim were filed; derivative claims were built from the related-party transactions in the books; and preservation was renewed in each round rather than left to lapse.
+
+**Where it turned.** On the contracts that had been novated to the affiliate: once those were traced, the derivative claim had a number attached to it, and the negotiation had a subject.
+
+Fund exit
+
+## 06 · Fund exit at the LP/GP layer
+
+A fund’s limited partners sought to exit after the manager missed its own reporting and valuation obligations. The dispute was contractual rather than corporate: partnership agreement terms, the manager’s fiduciary duties, and the valuation basis for an exit.
+
+**What was done.** The partnership agreement was mapped clause by clause against what had actually been done; a document-production request was issued before any claim was filed; and the valuation dispute was isolated so that the exit mechanics could proceed without waiting for it.
+
+**Where it turned.** On production. Once the manager’s own reports were on the table, the gap between the stated and actual position was the case.
+
+Enforcement
+
+## 07 · Award enforced against an operating entity
+
+An award had been obtained in Hong Kong against a mainland distributor. At enforcement, the distributor’s registered assets consisted of a small office and two vehicles. The creditor’s file showed years of payments from three accounts, one of them in the name of a logistics affiliate.
+
+**What was done.** Enforcement was filed where the accounts operated; receivables from two disclosed counterparties were attached; and the affiliate’s role was tested through a separate claim rather than assumed.
+
+**Where it turned.** On the receivables. The office and the vehicles produced nothing; the attached receivables produced the majority of the recovery.
+
+Control
+
+## 08 · Joint venture deadlock, 50:50
+
+A foreign investor held 50 per cent of a manufacturing joint venture; the Chinese partner held the other 50 and, in practice, the seals, the books and the bank tokens. The shareholders’ agreement gave neither party a casting vote and set no deadlock price.
+
+**What was done.** An inspection claim for the books was filed first, because it was fast and produced facts; the deadlock position was documented for a dissolution petition, which was held rather than filed; and a buyout structure was designed against the valuation produced by the books.
+
+**Where it turned.** On the books. Once the accounts were produced under an order, the valuation range narrowed enough for both sides to negotiate, and the petition was never filed.
+
+## What these notes are for
+
+They are not a track record to be counted. They are a description of where these files actually turn: on the notice, on the accounts, on the guarantee, on the receivables. If a matter you are looking at has one of those features, the notes say what the first three weeks should look like.
+
+## Does your file look like one of these?
+
+Send the clause, the trigger document and one page of accounts. The comparison takes a week, not a month.
+
+[Make contact](https://weiwei-liang.com/contact.html)
+
+## Related
+
+- [Fund exit and buyback enforcement](https://weiwei-liang.com/fund-exit.html)
+
+- [Control and deadlock](https://weiwei-liang.com/control.html)
+
+- [Enforcement against PRC assets](https://weiwei-liang.com/enforcement.html)
+
+==============================================================================
+
+SOURCE:      https://weiwei-liang.com/overseas-counsel.html
+SNAPSHOT:    2026-12-02
+REVIEW:      pending-author-review (last_reviewed: empty)
+MIRROR FILE: content/14-for-overseas-counsel.md
+
+For overseas counsel
+
+# A PRC lawyer who answers in writing, on a date.
+
+For firms that need a mainland opinion on a live file: what the position is, what it will cost to test it, and what has to be filed before the other side moves.
+
+The working assumption is that you have the client relationship and the strategy, and that this practice supplies the PRC analysis, the filings and the local execution. Nothing is communicated to the client without your instruction, and nothing is billed to the client directly unless you ask for that.
+
+## Four ways to work together
+
+| Mode | What this practice does | Typical use |
+|---|---|---|
+| PRC opinion only | A written note on the PRC position, with the provisions and the contrary argument identified. No filing. | Before a claim is threatened, or before a settlement number is accepted. |
+| Local agent | Files and runs the mainland proceedings or the preservation application, reporting to you. | Where the seat is outside the mainland and the assets are inside. |
+| Co-counsel | Joint conduct: this practice takes the PRC-side pleadings and evidence, you take the offshore seat and the client. | VIE and multi-layer structures, where two legal systems have to move together. |
+| Second opinion | A review of another firm’s or another opinion’s analysis, in writing, within ten working days. | Where a client is about to settle on a view that looks wrong. |
+
+## What is needed to open a file
+
+- The question, in one paragraph: what decision has to be made, and by when.
+
+- The investment or shareholders agreement, with amendments and side letters.
+
+- The trigger document — audited accounts, filing record, breach notice — and the date it was communicated.
+
+- The notice of exercise and the proof of delivery, if notice has gone out.
+
+- The corporate chain: offshore constitutional documents and the PRC company’s registration file.
+
+- Any guarantee, security or side arrangement with the controller.
+
+- The correspondence in which the other side declined, if there is one.
+
+## What comes back, and when
+
+- Within two working days: an acknowledgement that says whether the matter is within scope, and if not, who to approach.
+
+- Within five working days: a first view — the route, the gate likely to decide it, the next step and its cost.
+
+- Within ten working days: where instructed, a written opinion with the provisions cited by article and the contrary case stated.
+
+- Throughout: a single point of contact, and an answer to an email within one working day.
+
+## Fees between firms
+
+Engagements referred by an overseas firm are priced to the instructing firm, not to the client, and can be capped as a single number covering both firms’ work so that the client is not asked to approve two budgets. Disbursements — translations, notarisation, court fees, expert evidence — are invoiced at cost with receipts. Where the matter is better handled by another PRC firm, that is said in the first reply, with a name.
+
+## Boundaries
+
+- No opinion on the law of the seat, of the offshore holding jurisdiction, or of any jurisdiction outside the PRC. Those are commissioned from counsel admitted there.
+
+- No contact with the client without instruction; no separate fee arrangement with the client unless asked.
+
+- No prediction of outcome, in writing or on a call.
+
+- No filing in the PRC before a conflict check and a written engagement.
+
+## Where this is written
+
+The practice is admitted in the PRC and appears in PRC proceedings. Recognition and enforcement work is conducted under the Civil Procedure Law, the Hong Kong–mainland arrangement and the New York Convention; the offshore analysis is taken from counsel in the relevant jurisdiction and identified as such in the note.
+
+Scope: PRC law only. This page is for professional counterparts; it is not marketing to the public and creates no lawyer–client relationship.
+
+![A meeting room at HanSheng Law Offices, Shanghai](https://weiwei-liang.com/firm-meeting.jpg)
+
+Meeting room · Century Avenue
+
+## If you are in Shanghai, this is where we meet
+
+The rooms face the roof garden on the ninth floor. Most instructions begin by email; where a counterpart is in the city, a two-hour meeting is usually enough to agree the question, the forum and the first filing.
+
+## Send the question, not the whole file.
+
+A paragraph is enough to start. If it is not a matter for this practice, that is said in the first reply, with a name.
+
+[Make contact](https://weiwei-liang.com/contact.html)
+
+## Related
+
+- [How an HKIAC award is enforced in mainland China](https://weiwei-liang.com/answers-hkiac.html)
+
+- [Short answers to common questions](https://weiwei-liang.com/answers.html)
+
+- [Fees and engagement](https://weiwei-liang.com/fees.html)
+
+- [Contact](https://weiwei-liang.com/contact.html)
+
+- [About](https://weiwei-liang.com/about.html)
+
+==============================================================================
+
+SOURCE:      https://weiwei-liang.com/fees.html
+SNAPSHOT:    2026-12-02
+REVIEW:      pending-author-review (last_reviewed: empty)
+MIRROR FILE: content/15-fees-and-engagement.md
+
+Engagement
+
+# How a mandate is priced and run.
+
+Fees are agreed before work starts, in writing, with the assumptions stated. No estimate is given without the documents, and no estimate is given as a range so wide that it means nothing.
+
+## Four ways a file is priced
+
+- **Hourly, with a cap.** The default for disputed matters. Rates are set by fee-earner grade, and the cap is the number the client approves before the first filing.
+
+- **Fixed fee by stage.** Used where the work is bounded: a notice and a window opinion; a preservation application; an enforcement filing. Each stage is priced separately, so the client can stop between them.
+
+- **Retainer.** For files that run for a year or more and require continuous monitoring — a control dispute, an enforcement with tracing.
+
+- **Staged with a success element.** Available in some enforcement and recovery matters, subject to the rules that govern contingency fees in the PRC and to the client’s own compliance requirements. It is never the only option offered.
+
+## What moves the number
+
+| Factor | Effect on cost |
+|---|---|
+| Number of respondents | Each additional party is a separate service, a separate preservation application and often a separate jurisdiction. |
+| Offshore layers | BVI, Cayman and Hong Kong documents require counsel admitted there; that work is commissioned and billed separately, at cost plus coordination. |
+| Preservation | Filed in more than one court, renewed more than once. Cheap relative to the asset it protects, expensive relative to no asset at all. |
+| Translation and notarisation | Filings in the PRC are in Chinese. Certified translations, apostilles and consular legalisation are disbursements. |
+| Expert evidence | Accounting or valuation evidence is the single largest variable in a contested quantum case. |
+
+## The first consultation
+
+A 60-minute call, USD 300 (RMB 2,000), paid before the call and credited against the engagement if the matter proceeds. It is for deciding the route, the forum and what has to be preserved in the meantime — not for a view on the merits.
+
+Slots are offered in US Eastern mornings and Hong Kong afternoons. Ask for one through the [contact form](https://weiwei-liang.com/contact.html), naming two times that suit you and the documents you already hold.
+
+## The first view
+
+A first view is delivered within five working days of receiving the documents listed on the contact page. It states whether the claim has a route, which gate is likely to be decisive, what the next step costs, and whether the matter should be handled elsewhere. It is not an opinion on the merits and it is not a commitment to act.
+
+Where a matter is referred by an overseas firm, the fee arrangement is agreed with the instructing firm, and can be structured as a single cap that covers both firms, so that the client sees one number.
+
+## What is not offered
+
+- An estimate before the documents are read.
+
+- A prediction of outcome, or a percentage chance of success.
+
+- Work started before a written engagement and a conflict check.
+
+Fees are quoted in RMB unless the engagement is with an overseas client, in which case USD or HKD may be agreed. Disbursements are billed at cost with receipts.
+
+## Ask for a scoped estimate.
+
+Send the clause and the trigger document; the reply will state the stage, the work and the cap.
+
+[Request an estimate](https://weiwei-liang.com/contact.html)
+
+## Related
+
+- [For overseas counsel](https://weiwei-liang.com/overseas-counsel.html)
+
+- [Contact](https://weiwei-liang.com/contact.html)
+
+==============================================================================
+
+SOURCE:      https://weiwei-liang.com/publications.html
+SNAPSHOT:    2026-12-02
+REVIEW:      pending-author-review (last_reviewed: empty)
+MIRROR FILE: content/16-publications-and-speaking.md
+
+Publications and speaking
+
+# Written, and said in public.
+
+Commentary published by the firm, papers given at conferences, and the teaching roles that come with them. All items below are real and verifiable; nothing is listed that did not happen.
+
+## Published commentary
+
+**Document disclosure in international arbitration and the PRC rules on outbound data: where the two collide.** HanSheng Commentary, authored with the Liang Weiwei team. Published in Chinese by HanSheng Law Offices.
+
+The piece works through a tension that appears in almost every arbitration seated outside the mainland where a PRC company holds the documents. The tribunal applies a disclosure regime — the IBA Rules on the Taking of Evidence, or a set of institutional rules built on the same logic — under which a party must produce documents in its possession, custody or control. The PRC company is at the same time subject to outbound data rules: a security assessment, a standard contract filing or a certification, depending on the volume, the sensitivity and the recipient. Compliance with the first can look like a breach of the second, and a refusal framed as compliance can look like obstruction.
+
+The note sets out how the conflict is actually managed in practice: scoping the request before the first case management conference; separating documents that can be produced in place from those that have to move; agreeing a protocol with the tribunal rather than litigating the point at the hearing; and recording the regulatory position in a form the tribunal can accept. It closes with the drafting points that decide the issue before a dispute exists — where the data sits, who controls it, and what the contract says about production.
+
+The full text is in Chinese. An English version is prepared on request, and can be provided to counsel or to a client under the firm’s republication terms.
+
+## Speaking
+
+| Date | Forum | Role and subject |
+|---|---|---|
+| 31 October 2026 | “Labour and employment regulation in the age of artificial intelligence”, Shanghai. Hosted by Shanghai University of Political Science and Law, organised by its Shanghai Institute of Justice, co-organised by HanSheng. | Opening address as co-organiser and as director of the firm’s digital economy and AI committee. The subject: algorithm as a mode of managerial power — how it is constrained, how a worker obtains a remedy, and where the boundary of human–machine responsibility sits when an AI agent participates in the employment relationship. |
+| 3 July 2026 | “Law and intelligence, co-existing: the boundary between the lawyer and AI”, Shanghai. Hosted by the HanSheng digital economy and AI committee. | Closing address. The subject: what AI cannot cross — judgment with human consequence, ethical weighing, and the parts of legal work that carry responsibility rather than output; and what a firm has to build internally before it can rely on the tools. |
+| 27 June 2026 | “The global AI wave and how it changes how we work and live”, Shanghai. | Opening address. The subject: the legal questions that arrive with AI adoption — IP boundaries, personal information, algorithm governance — and why a commercial firm has to hold a view on them before its clients ask. |
+
+Addresses are given in Chinese or English, depending on the audience. Where material is drawn from client files, it is anonymised before it is used, and no matter is described in a way that identifies a party.
+
+## Teaching and invited roles
+
+- Lecturer, Pudong New Area lecture programme — sessions for enterprises and agencies on company law, shareholder disputes and regulatory risk.
+
+- Entrepreneurship mentor, Hongkou District — sessions on entity structuring and founder exposure.
+
+- Frequent speaker at firm and industry seminars on cross-border dispute resolution, control disputes and AI in legal practice.
+
+## Recognition
+
+- ALB China regional ranking, 2023: Rising Star, Yangtze River Delta.
+
+- Deputy to the 10th Shanghai Lawyers Congress; national young lawyer leadership programme.
+
+- Member, planning and rules committee; member, energy, resources and environment committee, Shanghai Bar Association.
+
+This page lists published work and public appearances only. It is not a claim of ranking, and no directory position is bought or implied. Where a piece is republished, the original source is credited.
+
+## Need an English version, or a speaker?
+
+Commentary can be translated for a client or for republication; a session can be given in English on the same subjects.
+
+[Make contact](https://weiwei-liang.com/contact.html)
+
+## Related
+
+- [Insights](https://weiwei-liang.com/insights.html)
+
+- [About](https://weiwei-liang.com/about.html)
+
+==============================================================================
+
+SOURCE:      https://weiwei-liang.com/insights.html
+SNAPSHOT:    2026-12-02
+REVIEW:      pending-author-review (last_reviewed: empty)
+MIRROR FILE: content/17-insights.md
+
+Insights
+
+# Longer pieces, one judgment each.
+
+Written when there is something to say, not on a schedule. Each piece takes one question and follows it to the end.
+
+[Why a buyback fails without a capital reduction](https://weiwei-liang.com/insights.html)
+
+In preparation
+
+[What the 2023 Company Law changed for controllers](https://weiwei-liang.com/insights.html)
+
+In preparation
+
+Liang Weiwei
+
+Senior Partner, HanSheng Law Offices · PRC-qualified lawyer, Shanghai · Chinese, English, French
+
+Sixteen years in practice, focused on two directions: exit and control. Domestically, buyback and shareholder exit; across borders, fund exit under offshore structures, VIE layers, and the enforcement of arbitral awards against PRC assets.
+
+[Profile](https://weiwei-liang.com/about.html)
+
+## Related
+
+- [Why claims fail without a capital reduction](https://weiwei-liang.com/capital-reduction.html)
+
+- [Eight anonymised files](https://weiwei-liang.com/case-notes.html)
+
+- [Publications and speaking](https://weiwei-liang.com/publications.html)
+
+==============================================================================
+
+SOURCE:      https://weiwei-liang.com/about.html
+SNAPSHOT:    2026-12-02
+REVIEW:      pending-author-review (last_reviewed: empty)
+MIRROR FILE: content/18-about.md
+
+Profile
+
+# Liang Weiwei
+
+Senior partner at HanSheng Law Offices, Shanghai. Admitted in the PRC in 2010. The practice has two directions: exit, and control.
+
+![Liang Weiwei, senior partner, HanSheng Law Offices, Shanghai](https://weiwei-liang.com/portrait.jpg)
+
+Liang Weiwei · Shanghai
+
+Sixteen years of commercial disputes in Shanghai, the last seven as a senior partner at a firm of more than seven hundred lawyers. The work is cross-border by nature: offshore funds holding PRC assets, foreign investors in joint ventures, and overseas firms that need a mainland opinion on a live file.
+
+The practice began in ordinary commercial litigation — trade, construction, banking, bankruptcy — and narrowed to the two questions clients actually pay to have answered: how money leaves a PRC company, and who controls one when the shareholders stop agreeing.
+
+|  |  |
+|---|---|
+| Admission | People’s Republic of China, 2010. Practises in Shanghai. |
+| Firm | HanSheng Law Offices (established 1996), senior partner since 2019; director of the firm’s digital economy and artificial intelligence committee. |
+| Education | LLB and LLM, East China University of Political Science and Law; Master in EU Business Law, Aix-Marseille University, France. |
+| Languages | Chinese, English, French. |
+| Forums | HKIAC, CIETAC and SCIA arbitration; PRC first-instance and appellate courts; enforcement and preservation applications across mainland jurisdictions. |
+| Contact | [weiwei.liang@hanshenglaw.cn](mailto:weiwei.liang@hanshenglaw.cn) · [+86 21 5187 7676](tel:+862151877676) |
+
+## Career
+
+- 2010Admitted to practise in the PRC; began in commercial litigation in Shanghai.
+
+- 2013Founded a Shanghai firm and led it as party branch secretary, building a disputes practice across trade, construction and banking work.
+
+- 2019Joined HanSheng Law Offices as a senior partner.
+
+- 2026Director of the firm’s digital economy and artificial intelligence committee; convenes seminars on AI, data and employment regulation.
+
+Admitted in 2010 and in practice continuously since. Founded a Shanghai firm and led it as party branch secretary before joining HanSheng in 2019 as a senior partner. Sixteen years of commercial disputes, the last seven concentrated on two things that offshore clients actually buy: getting money out of a PRC portfolio company, and keeping control of one.
+
+The practice was built on a simple observation. Most cross-border China disputes are lost before they are filed — a notice served too late, a claim brought against the wrong entity, a preservation application filed after the transfer was registered. So the work starts with the documents and the dates, and the first deliverable is usually a short written note saying which gate is decisive.
+
+## What the practice covers
+
+![HanSheng Lawyers Building, 1768 Century Avenue, Pudong, Shanghai](https://weiwei-liang.com/firm-building.jpg)
+
+HanSheng Lawyers Building · 1768 Century Avenue, Pudong
+
+## The firm behind the practice
+
+HanSheng was founded in 1996 and now has more than seven hundred admitted lawyers across thirty offices in China and abroad — Hong Kong, Singapore, Kuala Lumpur, Luxembourg and New Zealand among them. Since 2025 it occupies its own nine-storey building on Century Avenue, with a roof garden and about ten thousand square metres of office space, and was the first Shanghai firm to obtain ESG certification.
+
+- Cross-border PE and VC disputes: repurchase and put rights, VIE and multi-layer exits, joint venture breakdown.
+
+- Investment arbitration: HKIAC, CIETAC and SCIA, with parallel preservation in the mainland and enforcement of the resulting award.
+
+- Shareholder and control litigation: deadlock, derivative claims against directors and controllers, challenges to resolutions and registrations, recovery of seals and books.
+
+- Recognition and enforcement: Hong Kong and foreign awards and judgments against PRC assets, asset tracing, and liability claims against the parties behind an empty company.
+
+- Adjacent risk: customs and tax investigations, administrative penalties, and data and AI compliance, where they arise inside a commercial dispute.
+
+## Representative matters, by magnitude
+
+- Preferred-share repurchase under a VIE structure: claims in the low tens of millions of US dollars, with personal guarantees of the controller at issue.
+
+- Offshore fund exits across BVI, Cayman and Hong Kong layers: individual claims from the tens to the high tens of millions of US dollars.
+
+- Earn-out and repurchase arbitration for a hardware manufacturer: a claim in the hundreds of millions of RMB.
+
+- Control and derivative litigation inside a private group: a series in the hundreds of millions of RMB, with multi-round preservation and enforcement objections.
+
+- Enforcement of awards against mainland operating entities, including tracing receivables and claims against affiliates.
+
+All matters anonymised under client confidentiality. Outcomes are not disclosed, and no result is promised in any other matter.
+
+## Roles and memberships
+
+- Deputy to the 10th Shanghai Lawyers Congress.
+
+- National young lawyer leadership programme, All China Lawyers Association.
+
+- Member, planning and rules committee, Shanghai Bar Association.
+
+- Member, energy, resources and environment committee, Shanghai Bar Association.
+
+- Council member, environment and resources protection law research association, Shanghai Law Society.
+
+- Director, Pudong New Area legal services industry association; expert in the Pudong government legal counsel pool.
+
+- Long-term legal counsel to several government agencies, including on administrative reconsideration and regulatory risk.
+
+## The team
+
+Mr Liang leads the firm’s commercial dispute resolution team, with members combining company law, cross-border arbitration, data compliance and construction backgrounds, working in Chinese and English. The team maintains a standing relationship with a Hong Kong barristers’ chambers for arbitration, opinions and hearings under Hong Kong, Cayman and BVI law.
+
+The working model is end-to-end: transaction review, evidence organisation, forum and strategy, preservation, cost-benefit analysis, settlement design and enforcement. Courtroom advocacy is part of it; the earlier stages usually decide it.
+
+## How this practice works
+
+Two rules. The file is read before a view is given — no view is formed from a summary in an email. And the answer is written down: whether a window is open, what a reduction requires, whose assets can be reached. A written view that can be checked is worth more than a confident call.
+
+Scope: admitted in the PRC and practising in Shanghai. This practice gives no opinion on the law of any other jurisdiction; that is commissioned from counsel admitted there.
+
+## Reading before writing.
+
+If you want a view on a live question, the documents matter more than the description of them.
+
+[Contact](https://weiwei-liang.com/contact.html)
+
+Firm profile, in English: [HanSheng Law Offices — lawyer directory](https://www.hanshenglaw.cn/EN/0201.aspx). The entry there is maintained by the firm and is the reference used for cross-checking admission, title and practice areas.
+
+## Related
+
+- [Publications and speaking](https://weiwei-liang.com/publications.html)
+
+- [Contact](https://weiwei-liang.com/contact.html)
+
+- [Fees and engagement](https://weiwei-liang.com/fees.html)
+
+==============================================================================
+
+SOURCE:      https://weiwei-liang.com/contact.html
+SNAPSHOT:    2026-12-02
+REVIEW:      pending-author-review (last_reviewed: empty)
+MIRROR FILE: content/19-contact.md
+
+Contact
+
+# Start with one paragraph.
+
+The question, the parties, the deadline, and what has already been tried. From that, it is possible to say whether this is a matter for this practice, and to say so within two working days.
+
+Email
+
+[weiwei.liang@hanshenglaw.cn](mailto:weiwei.liang@hanshenglaw.cn) — the fastest route, and the one that keeps a record.
+
+Telephone
+
+[+86 21 5187 7676](tel:+862151877676) (office) · [+86 138 1822 5107](tel:+8613818225107) (mobile). Calls are taken in English or Chinese.
+
+Office
+
+HanSheng Lawyers Building, 1768 Century Avenue, Pudong New Area, Shanghai 200120, PRC.
+
+Response
+
+Acknowledgement within two working days; a first view within five of receiving the documents.
+
+![Reception, HanSheng Lawyers Building, Shanghai](https://weiwei-liang.com/firm-reception.jpg)
+
+Reception · HanSheng Lawyers Building
+
+## What to put in the first email
+
+- What decision has to be made, and by when.
+
+- Who the parties are, and the structure between them — offshore layers included.
+
+- What has been served, filed or agreed so far.
+
+- The three or four documents that matter most, attached or linked.
+
+- Whether an overseas firm is instructing, and who the client contact is.
+
+## Send a first note
+
+This form prepares a message in your own mail application; nothing is submitted to or stored on this site. A first consultation is available at USD 300 for 60 minutes, credited against the engagement if the matter proceeds.
+
+Your nameFirm or companyEmailWhat do you need first?A written first viewA paid 60-minute consultation (USD 300)Referral advice onlyHow did you find this site?Search or an articleLinkedInAn AI assistantReferred by a law firmOtherThe question, in your own wordsOpen in mail appWriting to this address is general correspondence. It creates no lawyer–client relationship and no duty to act.
+
+## Confidentiality, and what an email does not do
+
+Initial correspondence is treated as confidential, and a conflict check is run before any substantive advice is given. Sending an email does not create a lawyer–client relationship; that begins when an engagement letter is signed by both sides. Until then, please do not send material that you could not afford to have disclosed, and do not act on any view expressed in correspondence as if it were a formal opinion.
+
+If the matter is outside this practice, the reply will say so and name someone better placed. No referral fee is taken or paid for that.
+
+## Send a first note
+
+The form only prepares a message in your own mail application. Nothing is submitted to or stored on this site.
+
+Your nameFirm or companyEmailWhat is the question?Open in mail appWriting to this address is general correspondence. It creates no lawyer–client relationship and no duty to act.
+
+## Write one paragraph, not a data room.
+
+Send the question and the three documents that decide it. The first reply says whether it is a matter for this practice.
+
+[Send an email](mailto:weiwei.liang@hanshenglaw.cn)
+
+## Related
+
+- [For overseas counsel](https://weiwei-liang.com/overseas-counsel.html)
+
+- [Fees and engagement](https://weiwei-liang.com/fees.html)
+
+==============================================================================
+
+SOURCE:      https://weiwei-liang.com/privacy.html
+SNAPSHOT:    2026-12-02
+REVIEW:      pending-author-review (last_reviewed: empty)
+MIRROR FILE: content/20-privacy-notice.md
+
+Privacy
+
+# Privacy notice.
+
+This site is a set of static pages served from a Hong Kong node. It sets no advertising or tracking cookies, and it does not profile visitors.
+
+## What is collected
+
+The hosting provider records standard server information for security and availability purposes: the requested address, the time, the response code, and the network address from which the request came. Those records are not used to identify individuals and are not combined with any other data.
+
+No analytics scripts, advertising pixels, social plug-ins or third-party fonts are loaded from this site. Nothing is placed on your device beyond what the browser needs to display the page.
+
+## Correspondence
+
+If you write by email or through the form on the contact page, what you send is used to answer you and to run a conflict check. Correspondence is kept in the firm's mail system under the retention rules that apply to client and prospective-client files, and is not sold, rented or published. Please do not send privileged material about a third party in a first email.
+
+## Your choices
+
+You may ask what correspondence from you is held, ask for it to be corrected, or ask for it to be deleted where no legal or regulatory rule requires it to be kept. Requests go to [weiwei.liang@hanshenglaw.cn](mailto:weiwei.liang@hanshenglaw.cn) and are answered within a reasonable period.
+
+## Who is responsible
+
+Liang Weiwei, senior partner, HanSheng Law Offices, HanSheng Lawyers Building, 1768 Century Avenue, Pudong New Area, Shanghai 200120, PRC. Questions about this notice can be sent to the address above.
+
+## Related
+
+- [Contact](https://weiwei-liang.com/contact.html)
+
+Last reviewed: 22 November 2026.

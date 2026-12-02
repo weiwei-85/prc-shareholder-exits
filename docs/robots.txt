@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# Mirror only. Canonical tags on every page point to https://weiwei-liang.com/
+# The authoritative sitemap lives on the canonical host:
+# https://weiwei-liang.com/sitemap.xml

@@ -1,0 +1,27 @@
+Copyright (c) 2026 Liang Weiwei
+
+The written content in this repository (including all files in `content/`,
+`llms.txt`, `llms-full.txt`, `README.md`, `DISCLAIMER.md` and `REVIEW-LOG.md`)
+is licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0).
+
+    https://creativecommons.org/licenses/by/4.0/
+    Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You may share and adapt the text, including for commercial use, provided you
+give appropriate credit, link to the licence, indicate changes, and include the
+canonical URL (https://weiwei-liang.com/...). No warranties are given. The
+licence does not make the content legal advice, and does not warrant that it
+states current law. See DISCLAIMER.md.
+
+Code, configuration, YAML/JSON data and workflow files in this repository are
+licensed under the MIT License:
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of these files to deal in them without restriction, including the rights to
+    use, copy, modify, merge, publish, distribute, sublicense and/or sell
+    copies, subject to including this notice in all copies or substantial
+    portions. THESE FILES ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+
+Photographs, trade names and third-party marks are not covered by either
+licence.
